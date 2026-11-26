@@ -71,6 +71,9 @@ p{margin:0}
 .hero h1 span{color:var(--claro)}
 .hero .lead{font-size:clamp(17px,1.6vw,20px);color:#C9D6EE;max-width:560px}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.novo{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:6px 14px 6px 6px;border-radius:999px;background:rgba(34,211,255,.1);border:1px solid rgba(34,211,255,.35);color:#DDF7FF;text-decoration:none;font-weight:700;font-size:14.5px}
+.novo b{background:var(--ciano);color:#04102A;border-radius:999px;padding:3px 10px;font-size:12.5px}
+.novo:hover{background:rgba(34,211,255,.18)}
 .prova{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:14px;color:#AFC0DE}
 .prova span{display:inline-flex;align-items:center;gap:7px}.prova svg{width:16px;height:16px;color:#4ADE80}
 .palco{position:relative;height:clamp(380px,44vw,540px)}
@@ -223,10 +226,51 @@ form .btn{grid-column:1/-1;width:100%}
 .feitoo{text-align:center;padding:10px 0 4px}
 .feitoo .ck{width:72px;height:72px;margin:6px auto 16px;border-radius:50%;background:var(--okbg);color:var(--ok);display:grid;place-items:center}
 .feitoo .ck svg{width:38px;height:38px}
+/* aplicações */
+#apps{position:relative;overflow:hidden}
+.app{position:relative;margin-top:44px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:clamp(20px,3.4vw,40px)}
+.app-top{max-width:780px}
+.app-t{font-size:clamp(24px,2.8vw,34px);font-weight:900;line-height:1.1;color:#fff}
+.emb svg{width:16px;height:16px}
+.rota{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:22px;margin-top:28px;align-items:stretch}
+.mapa{position:relative;border-radius:18px;overflow:hidden;background:#E8EEE4;box-shadow:0 30px 70px -24px rgba(0,0,0,.7);min-height:300px}
+.mapa>svg{display:block;width:100%;height:100%;min-height:300px}
+.rt{fill:none;stroke:#1F56F0;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.rt-c{fill:none;stroke:#fff;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+.rt,.rt-c{stroke-dasharray:var(--L,2000);stroke-dashoffset:var(--L,2000);transition:stroke-dashoffset 2.6s cubic-bezier(.4,0,.2,1) .3s}
+.vis .rt,.vis .rt-c{stroke-dashoffset:0}
+.pin{opacity:0;transform:translateY(-10px);transform-box:fill-box;transition:opacity .4s,transform .4s}
+.vis .pin{opacity:1;transform:none}
+.busca{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:14px;background:#fff;color:#0B1428;border-radius:14px;padding:10px 12px 10px 16px;box-shadow:0 14px 30px -12px rgba(0,0,0,.45);font-size:14px}
+.busca small{display:block;color:#53607A;font-size:11.5px;font-weight:700;line-height:1.1}
+.busca b{white-space:nowrap}
+.busca div+div{border-left:1px solid #DFE5F0;padding-left:14px}
+.gerar{background:#1F56F0;color:#fff;font-weight:800;border-radius:10px;padding:9px 14px;white-space:nowrap;font-size:13.5px}
+.resumo{position:absolute;left:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;background:#071B44;color:#CFE0FF;border-radius:12px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 14px 30px -12px rgba(0,0,0,.5)}
+.resumo b{color:#fff;font-size:14px}
+.roteiro{list-style:none;margin:0;padding:18px;background:#fff;color:#0B1428;border-radius:18px;display:flex;flex-direction:column}
+.roteiro li{display:grid;grid-template-columns:52px 30px minmax(0,1fr);gap:10px;align-items:start;padding:9px 0;border-top:1px solid #E6EBF3}
+.roteiro li:first-child{border-top:0}
+.roteiro time{font:800 15px var(--fd);color:#1F56F0;padding-top:4px}
+.roteiro .bd{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;font:800 13px var(--fd)}
+.roteiro .bd svg{width:16px;height:16px}
+.roteiro b{display:block;font-size:14.5px;line-height:1.3}
+.roteiro small{color:#53607A;font-size:12.5px}
+.feat{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.feat li{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:12px;padding:12px 14px;font-weight:700;font-size:15px;color:#EAF0FA}
+.feat i{flex:none;width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff}
+.feat i svg{width:17px;height:17px}
+.chk{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.chk li{display:flex;gap:10px;color:#DCE6F7}
+.chk svg{flex:none;width:21px;height:21px;color:var(--ciano);margin-top:2px}
+.c-cli{background:#1F56F0}.c-nov{background:#0E9AB8}.c-pos{background:#E8590C}.c-res{background:#C92A2A}.c-hot{background:#0B2A66}
+@media (max-width:900px){.rota{grid-template-columns:minmax(0,1fr)}.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.busca{position:static;margin:0;border-radius:0;box-shadow:none;border-bottom:1px solid #DFE5F0;flex-wrap:wrap;gap:8px 14px}.resumo{position:static;border-radius:0}.mapa{display:flex;flex-direction:column}.mapa>svg{order:2;min-height:240px}.busca{order:1}.resumo{order:3}.feat{grid-template-columns:minmax(0,1fr)}}
+
 /* revelar */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
 .rv.vis{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.msg,.toast{opacity:1;transform:none}.graf i{transform:none}.barra i{width:var(--p)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.msg,.toast{opacity:1;transform:none}.graf i{transform:none}.barra i{width:var(--p)}.rt,.rt-c{stroke-dashoffset:0!important}.pin{opacity:1;transform:none}}
 /* larguras */
 .ct{display:none}
 @media (max-width:600px){.lg{display:none}.ct{display:inline}}
@@ -270,7 +314,7 @@ form .btn{grid-column:1/-1;width:100%}
 <rect x="368" y="222" width="190" height="4" rx="2" fill="url(#rcvln)"/><rect x="1440" y="222" width="230" height="4" rx="2" fill="url(#rcvln)"/>
 <g fill="var(--rc-tag)"><path transform="translate(590.00 236) scale(0.02776 -0.02013)" d="M793 -20C1161 -20 1425 217 1425 600V779H822V569H1166C1161 355 1018 219 794 219C543 219 371 408 371 745C371 1083 547 1271 788 1271C969 1271 1091 1173 1139 1014H1412C1366 1307 1113 1510 785 1510C395 1510 103 1223 103 743C103 272 382 -20 793 -20Z"/><path transform="translate(644.24 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(690.33 236) scale(0.02776 -0.02013)" d="M673 -23C1029 -23 1237 156 1237 418C1237 678 1020 793 799 846L660 882C539 912 406 962 406 1087C406 1200 508 1283 676 1283C837 1283 945 1209 958 1082H1217C1210 1331 998 1510 680 1510C368 1510 136 1334 136 1071C136 861 283 735 532 671L701 627C862 585 970 536 970 420C970 292 847 205 671 205C503 205 370 281 358 438H95C107 144 326 -23 673 -23Z"/><path transform="translate(738.96 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(788.16 236) scale(0.02776 -0.02013)" d="M50 0H342L464 369H1021L1148 0H1441L909 1490H570ZM535 584 598 774C639 907 684 1074 737 1282C792 1076 839 911 883 774L948 584ZM881 1664C992 1664 1069 1756 1072 1911H923C918 1848 900 1819 859 1819C791 1819 728 1915 608 1915C489 1915 419 1822 415 1670H567C569 1721 589 1761 628 1761C687 1761 762 1664 881 1664Z"/><path transform="translate(841.18 236) scale(0.02776 -0.02013)" d="M788 -20C1178 -20 1471 263 1471 744C1471 1226 1178 1510 788 1510C397 1510 103 1226 103 744C103 264 397 -20 788 -20ZM788 219C544 219 371 405 371 744C371 1085 544 1271 788 1271C1030 1271 1202 1086 1202 744C1202 404 1030 219 788 219Z"/><path transform="translate(922.52 236) scale(0.02776 -0.02013)" d="M417 1490H150V0H417Z"/><path transform="translate(949.92 236) scale(0.02776 -0.02013)" d="M150 0H422V740C422 823 413 980 403 1164C503 970 559 864 637 739L1102 0H1405V1490H1134V708C1134 617 1140 466 1150 322C1085 471 1020 584 967 669L452 1490H150Z"/><path transform="translate(1004.75 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(1053.94 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(1100.02 236) scale(0.02776 -0.02013)" d="M150 0H1075V225H417V1490H150Z"/><path transform="translate(1143.83 236) scale(0.02776 -0.02013)" d="M417 1490H150V0H417Z"/><path transform="translate(1171.23 236) scale(0.02776 -0.02013)" d="M793 -20C1161 -20 1425 217 1425 600V779H822V569H1166C1161 355 1018 219 794 219C543 219 371 408 371 745C371 1083 547 1271 788 1271C969 1271 1091 1173 1139 1014H1412C1366 1307 1113 1510 785 1510C395 1510 103 1223 103 743C103 272 382 -20 793 -20Z"/><path transform="translate(1225.47 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(1271.56 236) scale(0.02776 -0.02013)" d="M150 0H422V740C422 823 413 980 403 1164C503 970 559 864 637 739L1102 0H1405V1490H1134V708C1134 617 1140 466 1150 322C1085 471 1020 584 967 669L452 1490H150Z"/><path transform="translate(1326.38 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(1375.58 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/></g></svg></a>
     <nav class="nav" aria-label="Seções">
-      <a href="#beneficios">Benefícios</a><a href="#como">Como funciona</a><a href="#ia">Assistente IA</a><a href="#perguntas">Perguntas</a>
+      <a href="#beneficios">Benefícios</a><a href="#como">Como funciona</a><a href="#apps">Aplicações IA</a><a href="#perguntas">Perguntas</a>
     </nav>
     <button class="btn cta sm" data-avisar type="button"><svg><use href="#sino"/></svg><span class="lg">Me avise no lançamento</span><span class="ct">Me avise</span></button>
   </div>
@@ -284,7 +328,8 @@ form .btn{grid-column:1/-1;width:100%}
       <span class="selo"><i></i>Pré-cadastro aberto · lançamento em breve</span>
       <h1>Você vende. <span>O app cuida do resto.</span></h1>
       <p class="lead">Pedidos, comissões, agenda, clientes e financeiro da sua representação têxtil num só lugar — no computador e no celular, na hora da visita.</p>
-      <div class="ctas">
+      <a class="novo" href="#apps"><b>Novo</b>Assistente de Pedidos com IA e RotaSeller<span aria-hidden="true">→</span></a>
+      <div class="ctas" style="margin-top:22px">
         <button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Quero ser avisado no lançamento</button>
         <a class="btn lin" data-app href="#beneficios">Ver o que o app faz</a>
       </div>
@@ -424,20 +469,60 @@ form .btn{grid-column:1/-1;width:100%}
   </div>
 </section>
 
-<section class="band escuro" id="ia">
-  <div class="w iag">
-    <div class="rv">
-      <span class="emb">Em desenvolvimento</span>
-      <h2>Fale. A assistente monta o pedido.</h2>
-      <p class="sub">Saiu do cliente? É só contar o que vendeu. A assistente de IA do REP CONTROL TEX monta o pedido completo, pergunta o que estiver faltando e mostra para você confirmar. Confirmou, ela registra e envia para a fábrica, o cliente e você.</p>
-      <div class="ctas"><button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Quero conhecer primeiro</button></div>
+<section class="band escuro" id="apps">
+  <svg class="trama" aria-hidden="true"><rect width="100%" height="100%" fill="url(#fios)"/></svg>
+  <div class="w" style="position:relative">
+    <div class="rv" style="max-width:760px">
+      <span class="k">Aplicações inteligentes</span>
+      <h2>Duas aplicações que trabalham enquanto você vende.</h2>
+      <p class="sub">O RotaSeller planeja a sua viagem de vendas. O Assistente de Pedidos transforma o que você conta em pedido pronto. As duas fazem parte do REP CONTROL TEX.</p>
     </div>
-    <div class="chat rv" aria-label="Exemplo de conversa com a assistente" role="img">
-      <div class="msg eu">Estive na Confecções Aurora. Vendi 120 kg de malha PV e 80 kg de moletom, prazo 30/60/90.</div>
-      <div class="msg ia">Pedido montado com a tabela da <b>Malharia Vale Azul</b>: R$ 8.600,00. Falta só uma coisa: qual a cor do moletom?</div>
-      <div class="msg eu">Mescla cinza.</div>
-      <div class="msg ia">Pronto! Confere o pedido nº 1.285? Se estiver ok, eu envio para a <b>fábrica</b>, o <b>cliente</b> e você.</div>
+
+    <div class="app rv" id="rotaseller">
+      <div class="app-top">
+        <span class="emb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>RotaSeller · em desenvolvimento</span>
+        <h3 class="app-t">Diga a cidade e o bairro. O RotaSeller monta o seu dia.</h3>
+        <p class="sub">O mapa mostra as empresas do seu segmento na região, encontradas pelo CNPJ. O RotaSeller escolhe a melhor ordem de visitas e encaixa no caminho o posto, o almoço e o hotel mais em conta. Você recebe o roteiro pronto no celular.</p>
+      </div>
+      <div class="rota">
+        <div class="mapa" role="img" aria-label="Exemplo de mapa com rota de 5 visitas, empresas da região, posto, restaurante e hotel">
+          <svg viewBox="25 -85 660 590" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect x="-300" y="-300" width="1400" height="1100" fill="#E8EEE4"/><rect x="20" y="25" width="130" height="85" rx="18" fill="#CDE4C0"/><rect x="510" y="290" width="190" height="120" rx="18" fill="#CDE4C0"/><rect x="295" y="25" width="110" height="50" rx="18" fill="#CDE4C0"/><rect x="15" y="380" width="80" height="50" rx="18" fill="#CDE4C0"/><rect x="430" y="-70" width="170" height="90" rx="18" fill="#CDE4C0"/><rect x="180" y="420" width="160" height="70" rx="18" fill="#CDE4C0"/><path d="M-120 225 C110 175 190 115 300 140 S520 118 800 30" fill="none" stroke="#A8CBEE" stroke-width="28" stroke-linecap="round"/><path d="M60 -300V800" stroke="#fff" stroke-width="6"/><path d="M110 -300V800" stroke="#fff" stroke-width="6"/><path d="M170 -300V800" stroke="#fff" stroke-width="6"/><path d="M220 -300V800" stroke="#fff" stroke-width="6"/><path d="M290 -300V800" stroke="#fff" stroke-width="6"/><path d="M360 -300V800" stroke="#fff" stroke-width="6"/><path d="M420 -300V800" stroke="#fff" stroke-width="6"/><path d="M470 -300V800" stroke="#fff" stroke-width="6"/><path d="M540 -300V800" stroke="#fff" stroke-width="6"/><path d="M610 -300V800" stroke="#fff" stroke-width="6"/><path d="M670 -300V800" stroke="#fff" stroke-width="6"/><path d="M-300 -60H1000" stroke="#fff" stroke-width="6"/><path d="M-300 -10H1000" stroke="#fff" stroke-width="6"/><path d="M-300 40H1000" stroke="#fff" stroke-width="6"/><path d="M-300 90H1000" stroke="#fff" stroke-width="6"/><path d="M-300 130H1000" stroke="#fff" stroke-width="6"/><path d="M-300 170H1000" stroke="#fff" stroke-width="6"/><path d="M-300 210H1000" stroke="#fff" stroke-width="6"/><path d="M-300 250H1000" stroke="#fff" stroke-width="6"/><path d="M-300 300H1000" stroke="#fff" stroke-width="6"/><path d="M-300 360H1000" stroke="#fff" stroke-width="6"/><path d="M-300 410H1000" stroke="#fff" stroke-width="6"/><path d="M-300 460H1000" stroke="#fff" stroke-width="6"/><path d="M-300 500H1000" stroke="#fff" stroke-width="6"/><path d="M-300 250H1000M360 -300V800" stroke="#F6DE97" stroke-width="12"/><path d="M-300 250H1000M360 -300V800" stroke="#FBEFC6" stroke-width="5"/><g class="pin" style="transition-delay:.2s"><circle cx="170" cy="130" r="9" fill="#0E9AB8" stroke="#fff" stroke-width="3"/></g><g class="pin" style="transition-delay:.2s"><circle cx="290" cy="90" r="9" fill="#0E9AB8" stroke="#fff" stroke-width="3"/></g><g class="pin" style="transition-delay:.2s"><circle cx="420" cy="360" r="9" fill="#0E9AB8" stroke="#fff" stroke-width="3"/></g><g class="pin" style="transition-delay:.2s"><circle cx="540" cy="360" r="9" fill="#0E9AB8" stroke="#fff" stroke-width="3"/></g><g class="pin" style="transition-delay:.2s"><circle cx="60" cy="250" r="9" fill="#0E9AB8" stroke="#fff" stroke-width="3"/></g><g class="pin" style="transition-delay:.2s"><circle cx="290" cy="210" r="9" fill="#0E9AB8" stroke="#fff" stroke-width="3"/></g><g class="pin" style="transition-delay:.2s"><circle cx="670" cy="300" r="9" fill="#0E9AB8" stroke="#fff" stroke-width="3"/></g><g class="pin" style="transition-delay:.2s"><circle cx="540" cy="130" r="9" fill="#0E9AB8" stroke="#fff" stroke-width="3"/></g><g class="pin" style="transition-delay:.2s"><circle cx="420" cy="90" r="9" fill="#0E9AB8" stroke="#fff" stroke-width="3"/></g><path class="rt-c" d="M110 360V250H220V300H360V170H470V210H610"/><path class="rt" d="M110 360V250H220V300H360V170H470V210H610"/><path d="M610 210V90H646" fill="none" stroke="#0B2A66" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round"/><g class="pin" style="transition-delay:1.4s"><rect x="273" y="283" width="34" height="34" rx="10" fill="#E8590C" stroke="#fff" stroke-width="3"/><svg x="280" y="290" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5a2 2 0 012-2h6a2 2 0 012 2v16M3.5 21h13M8 8h4M15 9l3 3v6a1.5 1.5 0 003 0v-8l-3-3"/></svg></g><g class="pin" style="transition-delay:2.0s"><rect x="398" y="153" width="34" height="34" rx="10" fill="#C92A2A" stroke="#fff" stroke-width="3"/><svg x="405" y="160" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v7a2 2 0 002 2v9M11 3v7M9 3v6M17 21V3c-2 0-3.5 2.5-3.5 6s1.5 4 3.5 4"/></svg></g><g class="pin" style="transition-delay:2.9s"><rect x="647" y="73" width="34" height="34" rx="10" fill="#0B2A66" stroke="#fff" stroke-width="3"/><svg x="654" y="80" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 19V6M3 15h18v4M21 15v-2.5a3 3 0 00-3-3h-7V15"/><circle cx="7" cy="11.5" r="1.8"/></svg></g><g transform="translate(110 360)"><g class="pin" style="transition-delay:0.40s"><path d="M0 0c-10-12-17-19-17-28a17 17 0 1134 0c0 9-7 16-17 28z" fill="#1F56F0" stroke="#fff" stroke-width="3"/><text x="0" y="-22" text-anchor="middle" font-family="Archivo,Arial" font-weight="900" font-size="15" fill="#fff">1</text></g></g><g transform="translate(220 250)"><g class="pin" style="transition-delay:0.95s"><path d="M0 0c-10-12-17-19-17-28a17 17 0 1134 0c0 9-7 16-17 28z" fill="#1F56F0" stroke="#fff" stroke-width="3"/><text x="0" y="-22" text-anchor="middle" font-family="Archivo,Arial" font-weight="900" font-size="15" fill="#fff">2</text></g></g><g transform="translate(360 300)"><g class="pin" style="transition-delay:1.50s"><path d="M0 0c-10-12-17-19-17-28a17 17 0 1134 0c0 9-7 16-17 28z" fill="#1F56F0" stroke="#fff" stroke-width="3"/><text x="0" y="-22" text-anchor="middle" font-family="Archivo,Arial" font-weight="900" font-size="15" fill="#fff">3</text></g></g><g transform="translate(470 170)"><g class="pin" style="transition-delay:2.05s"><path d="M0 0c-10-12-17-19-17-28a17 17 0 1134 0c0 9-7 16-17 28z" fill="#1F56F0" stroke="#fff" stroke-width="3"/><text x="0" y="-22" text-anchor="middle" font-family="Archivo,Arial" font-weight="900" font-size="15" fill="#fff">4</text></g></g><g transform="translate(610 210)"><g class="pin" style="transition-delay:2.60s"><path d="M0 0c-10-12-17-19-17-28a17 17 0 1134 0c0 9-7 16-17 28z" fill="#1F56F0" stroke="#fff" stroke-width="3"/><text x="0" y="-22" text-anchor="middle" font-family="Archivo,Arial" font-weight="900" font-size="15" fill="#fff">5</text></g></g></svg>
+          <div class="busca">
+            <div><small>Cidade</small><b>Blumenau/SC</b></div>
+            <div><small>Bairro</small><b>Itoupava Norte</b></div>
+            <span class="gerar">Gerar rota</span>
+          </div>
+          <div class="resumo"><b>5 visitas</b><span>38 km</span><span>7h40 de roteiro</span><span>14 empresas na região</span></div>
+        </div>
+        <ol class="roteiro"><li><time>08:30</time><span class="bd c-cli">1</span><div><b>Confecções Aurora</b><small>Cliente · reposição de malhas</small></div></li><li><time>09:50</time><span class="bd c-cli">2</span><div><b>Moda Ponto Firme</b><small>Cliente · 74 dias sem comprar</small></div></li><li><time>10:50</time><span class="bd c-pos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 012-2h6a2 2 0 012 2v16M3.5 21h13M8 8h4M15 9l3 3v6a1.5 1.5 0 003 0v-8l-3-3"/></svg></span><div><b>Posto no caminho</b><small>Combustível mais barato da rota</small></div></li><li><time>11:15</time><span class="bd c-cli">3</span><div><b>Malhas Itoupava</b><small>Novo CNPJ · prospecção</small></div></li><li><time>12:30</time><span class="bd c-res"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v7a2 2 0 002 2v9M11 3v7M9 3v6M17 21V3c-2 0-3.5 2.5-3.5 6s1.5 4 3.5 4"/></svg></span><div><b>Almoço</b><small>Restaurante a 400 m da próxima visita</small></div></li><li><time>14:00</time><span class="bd c-cli">4</span><div><b>Têxtil Serra Verde</b><small>Retirar amostra de jacquard</small></div></li><li><time>15:40</time><span class="bd c-cli">5</span><div><b>Bordados Garcia</b><small>Novo CNPJ · prospecção</small></div></li><li><time>18:30</time><span class="bd c-hot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6M3 15h18v4M21 15v-2.5a3 3 0 00-3-3h-7V15"/><circle cx="7" cy="11.5" r="1.8"/></svg></span><div><b>Hotel para pernoite</b><small>Diárias mais em conta da região</small></div></li></ol>
+      </div>
+      <ul class="feat"><li><i class="c-nov"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V4h10v17M14 9h6v12M2 21h20M7.5 8h3M7.5 12h3M7.5 16h3"/></svg></i>Empresas do seu segmento pelo CNPJ</li><li><i class="c-cli"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3.5 3.5 0 000-7H8a3.5 3.5 0 010-7h8"/></svg></i>Melhor ordem de visitas</li><li><i class="c-hot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6M3 15h18v4M21 15v-2.5a3 3 0 00-3-3h-7V15"/><circle cx="7" cy="11.5" r="1.8"/></svg></i>Hotéis mais em conta</li><li><i class="c-pos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V5a2 2 0 012-2h6a2 2 0 012 2v16M3.5 21h13M8 8h4M15 9l3 3v6a1.5 1.5 0 003 0v-8l-3-3"/></svg></i>Postos no caminho</li><li><i class="c-res"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v7a2 2 0 002 2v9M11 3v7M9 3v6M17 21V3c-2 0-3.5 2.5-3.5 6s1.5 4 3.5 4"/></svg></i>Restaurantes perto das visitas</li><li><i class="c-cli"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></i>Roteiro pronto no celular</li></ul>
     </div>
+
+    <div class="app rv" id="ia">
+      <div class="iag">
+        <div>
+          <span class="emb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>Assistente de Pedidos · em desenvolvimento</span>
+          <h3 class="app-t">Saiu do cliente? Conte o que vendeu. O pedido fica pronto.</h3>
+          <p class="sub">Por texto ou áudio, do jeito que você fala. A assistente monta o pedido com a tabela e as condições da fábrica, pergunta o que estiver faltando e mostra tudo para você conferir.</p>
+          <ul class="chk">
+            <li><svg><use href="#ok"/></svg>Entende texto e áudio, sem formulário</li>
+            <li><svg><use href="#ok"/></svg>Usa a tabela de preço, o prazo e o desconto de cada fábrica</li>
+            <li><svg><use href="#ok"/></svg>Pergunta o que falta: cor, grade, prazo, transportadora</li>
+            <li><svg><use href="#ok"/></svg>Só envia depois da sua confirmação</li>
+            <li><svg><use href="#ok"/></svg>Manda a cópia para a fábrica, o cliente e você</li>
+          </ul>
+        </div>
+        <div class="chat" aria-label="Exemplo de conversa com a assistente" role="img">
+          <div class="msg eu">Estive na Confecções Aurora. Vendi 120 kg de malha PV e 80 kg de moletom, prazo 30/60/90.</div>
+          <div class="msg ia">Pedido montado com a tabela da <b>Malharia Vale Azul</b>: R$ 8.600,00. Falta só uma coisa: qual a cor do moletom?</div>
+          <div class="msg eu">Mescla cinza.</div>
+          <div class="msg ia">Pronto! Confere o pedido nº 1.285? Se estiver ok, eu envio para a <b>fábrica</b>, o <b>cliente</b> e você.</div>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:22px;color:#8EA0C2;font-size:13.5px;position:relative">Mapa, empresas e valores são exemplos ilustrativos. As duas aplicações estão em desenvolvimento; quem faz o pré-cadastro conhece primeiro.</p>
+    <div class="ctas" style="position:relative"><button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Quero conhecer primeiro</button></div>
   </div>
 </section>
 
@@ -481,7 +566,7 @@ form .btn{grid-column:1/-1;width:100%}
   <div class="w">
     <span class="k">Perguntas frequentes</span>
     <h2>Ficou alguma dúvida?</h2>
-    <div class="faq"><details><summary>Quando o app será lançado?</summary><p>O lançamento está previsto para as próximas semanas. Quem faz o pré-cadastro recebe o aviso primeiro, com acesso antecipado.</p></details><details><summary>Vou precisar cadastrar cartão para testar?</summary><p>Não. Você usa 30 dias com tudo do plano Básico. Só escolhe a forma de pagamento se quiser continuar.</p></details><details><summary>Quanto vai custar?</summary><p>Os planos começam em R$ 97 por mês, com desconto no plano anual. Pague por Pix, boleto ou cartão.</p></details><details><summary>Funciona para mais de uma fábrica?</summary><p>Sim, quantas representadas você tiver, cada uma com a própria regra de comissão, prazo de pagamento e tabela de preço.</p></details><details><summary>Consigo usar no celular?</summary><p>Sim. O app funciona no navegador do celular: você lança o pedido, consulta a carteira e vê a agenda do dia.</p></details><details><summary>Posso trazer minhas planilhas?</summary><p>Sim. Tabelas de preço e clientes entram por planilha Excel ou CSV, e os clientes também pelo CNPJ.</p></details><details><summary>Meus dados ficam seguros?</summary><p>Sim. Seguimos a LGPD, fazemos cópia de segurança diária e você pode baixar ou excluir seus dados quando quiser.</p></details><details><summary>Posso cancelar quando quiser?</summary><p>Sim, pela própria tela e sem multa. Você usa até o fim do período pago.</p></details></div>
+    <div class="faq"><details><summary>Quando o app será lançado?</summary><p>O lançamento está previsto para as próximas semanas. Quem faz o pré-cadastro recebe o aviso primeiro, com acesso antecipado.</p></details><details><summary>Vou precisar cadastrar cartão para testar?</summary><p>Não. Você usa 30 dias com tudo do plano Básico. Só escolhe a forma de pagamento se quiser continuar.</p></details><details><summary>Quanto vai custar?</summary><p>Os planos começam em R$ 97 por mês, com desconto no plano anual. Pague por Pix, boleto ou cartão.</p></details><details><summary>Funciona para mais de uma fábrica?</summary><p>Sim, quantas representadas você tiver, cada uma com a própria regra de comissão, prazo de pagamento e tabela de preço.</p></details><details><summary>Consigo usar no celular?</summary><p>Sim. O app funciona no navegador do celular: você lança o pedido, consulta a carteira e vê a agenda do dia.</p></details><details><summary>Posso trazer minhas planilhas?</summary><p>Sim. Tabelas de preço e clientes entram por planilha Excel ou CSV, e os clientes também pelo CNPJ.</p></details><details><summary>Meus dados ficam seguros?</summary><p>Sim. Seguimos a LGPD, fazemos cópia de segurança diária e você pode baixar ou excluir seus dados quando quiser.</p></details><details><summary>O que é o RotaSeller?</summary><p>É a aplicação de rotas do REP CONTROL TEX. Você informa a cidade e o bairro; ela mostra no mapa as empresas do seu segmento pelo CNPJ, monta a melhor ordem de visitas e sugere posto, restaurante e hotel mais em conta no caminho.</p></details><details><summary>Como funciona o Assistente de Pedidos?</summary><p>Você conta o que vendeu, por texto ou áudio. A assistente monta o pedido com a tabela da fábrica, pergunta o que faltar e só envia para a fábrica, o cliente e você depois da sua confirmação.</p></details><details><summary>Posso cancelar quando quiser?</summary><p>Sim, pela própria tela e sem multa. Você usa até o fim do período pago.</p></details></div>
   </div>
 </section>
 
@@ -523,7 +608,7 @@ form .btn{grid-column:1/-1;width:100%}
     </div>
     <div>
       <h4>Navegue</h4>
-      <ul><li><a href="#beneficios">Benefícios</a></li><li><a href="#como">Como funciona</a></li><li><a href="#ia">Assistente IA</a></li><li><a href="#perguntas">Perguntas</a></li></ul>
+      <ul><li><a href="#beneficios">Benefícios</a></li><li><a href="#como">Como funciona</a></li><li><a href="#apps">Aplicações IA</a></li><li><a href="#perguntas">Perguntas</a></li></ul>
     </div>
     <div>
       <h4>Lançamento</h4>
@@ -581,6 +666,9 @@ const io = new IntersectionObserver((es) => {
   for (const e of es) if (e.isIntersecting) { e.target.classList.add("vis"); io.unobserve(e.target); }
 }, { threshold: .18 });
 for (const el of document.querySelectorAll(".rv")) io.observe(el);
+
+/* comprimento da rota do RotaSeller */
+for (const p of document.querySelectorAll(".rt,.rt-c")) { try { p.style.setProperty("--L", Math.ceil(p.getTotalLength())); } catch (e) {} }
 
 /* contadores e avisos do topo */
 const fmt = (n) => n.toLocaleString("pt-BR");
