@@ -757,7 +757,7 @@ form .btn{grid-column:1/-1;width:100%}
 {
 /* Quando o app for publicado, coloque o endereço aqui: os botões passam a levar para o app. */
 const APP_URL = "";
-const DESTINO = "https://formsubmit.co/ajax/contato@profileid.com.br";
+const DESTINO = "https://script.google.com/macros/s/AKfycbw5Lt-rXIuDd6CBDiObC8-Je9j_Ert47s5VvgKuNRh9kOdp0d2nyNVoqnWhOLnhNulU/exec";
 
 document.getElementById("ano").textContent = new Date().getFullYear();
 
@@ -845,13 +845,13 @@ form.addEventListener("submit", async (e) => {
   if (form.elements["_honey"].value) return;
   const btn = document.getElementById("enviar");
   btn.disabled = true; btn.textContent = "Enviando…";
-  const dados = { _subject: "Pré-cadastro REP CONTROL TEX: " + form.elements["Nome"].value.trim(), _template: "table", _captcha: "false", Origem: "Landing page" };
+  const dados = { Origem: "Landing page" };
   for (const el of form.elements) if (el.name && el.name[0] !== "_") dados[el.name] = el.value.trim();
   dados["Autorização LGPD"] = "Sim, em " + new Date().toLocaleString("pt-BR");
-  dados._autoresponse = "Olá! Recebemos o seu pré-cadastro no REP CONTROL TEX. O lançamento é em dezembro de 2026 e você será um dos primeiros a saber, com acesso antecipado. Enquanto isso, se tiver alguma dúvida, é só responder este e-mail. Equipe ProfileID.";
   try {
-    const r = await fetch(DESTINO, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(dados) });
-    if (!r.ok) throw new Error("HTTP " + r.status);
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 20000);
+    await fetch(DESTINO, { method: "POST", mode: "no-cors", body: new URLSearchParams(dados), signal: ctl.signal });
+    clearTimeout(tm);
     try { window.va("event", { name: "pre-cadastro", segmento: dados["Segmento"] || "", estado: dados["Estado"] || "" }); } catch (e3) {}
     document.getElementById("ok-nome").textContent = dados["Nome"].split(" ")[0];
     document.getElementById("passo-form").hidden = true;
