@@ -194,6 +194,26 @@ p{margin:0}
 .sel b{display:block;font:900 clamp(24px,2.6vw,32px) var(--fd);color:var(--brand)}
 .sel span{color:var(--muted);font-size:14.5px}
 /* faq */
+/* Planos */
+.pl3{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:18px;margin-top:40px;align-items:stretch}
+.pln{position:relative;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 24px;display:flex;flex-direction:column;gap:10px}
+.pln.top{border:2px solid var(--brand);box-shadow:0 24px 60px -28px rgba(31,86,240,.55)}
+.pln .tg{position:absolute;top:-13px;left:22px;background:var(--brand);color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:4px 12px;letter-spacing:.02em}
+.pln .tg.eb{background:#0E9AB8}
+.pln h3{font-family:Archivo,sans-serif;font-weight:900;font-size:24px;margin:4px 0 0}
+.pln .ds{color:var(--muted);font-size:14.5px;min-height:42px}
+.pln .de{color:var(--muted);font-size:14px}.pln .de s{opacity:.8}
+.pln .pr{font-family:Archivo,sans-serif;font-weight:900;font-size:44px;line-height:1;color:var(--ink)}
+.pln .pr small{font-size:16px;font-weight:700;color:var(--muted);margin-left:2px}
+.pln .ob{font-size:13.5px;color:var(--muted)}
+.pln ul{list-style:none;padding:0;margin:8px 0 6px;display:grid;gap:8px;font-size:14.5px}
+.pln li{padding-left:24px;position:relative}
+.pln li::before{content:"";position:absolute;left:2px;top:6px;width:11px;height:6px;border-left:2.5px solid #0E9AB8;border-bottom:2.5px solid #0E9AB8;transform:rotate(-45deg)}
+.pln .btn{margin-top:auto;justify-content:center;width:100%}
+.pln.soon .pr{font-size:34px;color:var(--muted)}
+.selo-f{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:22px;font-size:14.5px;color:var(--muted)}
+.selo-f b{color:var(--ink)}
+@media(max-width:900px){.pl3{grid-template-columns:1fr}.pln .ds{min-height:0}}
 .faq{max-width:860px;margin:40px auto 0;display:grid;gap:10px}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:14px}
 .faq summary{list-style:none;cursor:pointer;padding:18px 54px 18px 20px;font-weight:800;font-size:16.5px;position:relative}
@@ -404,7 +424,7 @@ form .btn{grid-column:1/-1;width:100%}
 <rect x="368" y="222" width="190" height="4" rx="2" fill="url(#rcvln)"/><rect x="1440" y="222" width="230" height="4" rx="2" fill="url(#rcvln)"/>
 <g fill="var(--rc-tag)"><path transform="translate(590.00 236) scale(0.02776 -0.02013)" d="M793 -20C1161 -20 1425 217 1425 600V779H822V569H1166C1161 355 1018 219 794 219C543 219 371 408 371 745C371 1083 547 1271 788 1271C969 1271 1091 1173 1139 1014H1412C1366 1307 1113 1510 785 1510C395 1510 103 1223 103 743C103 272 382 -20 793 -20Z"/><path transform="translate(644.24 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(690.33 236) scale(0.02776 -0.02013)" d="M673 -23C1029 -23 1237 156 1237 418C1237 678 1020 793 799 846L660 882C539 912 406 962 406 1087C406 1200 508 1283 676 1283C837 1283 945 1209 958 1082H1217C1210 1331 998 1510 680 1510C368 1510 136 1334 136 1071C136 861 283 735 532 671L701 627C862 585 970 536 970 420C970 292 847 205 671 205C503 205 370 281 358 438H95C107 144 326 -23 673 -23Z"/><path transform="translate(738.96 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(788.16 236) scale(0.02776 -0.02013)" d="M50 0H342L464 369H1021L1148 0H1441L909 1490H570ZM535 584 598 774C639 907 684 1074 737 1282C792 1076 839 911 883 774L948 584ZM881 1664C992 1664 1069 1756 1072 1911H923C918 1848 900 1819 859 1819C791 1819 728 1915 608 1915C489 1915 419 1822 415 1670H567C569 1721 589 1761 628 1761C687 1761 762 1664 881 1664Z"/><path transform="translate(841.18 236) scale(0.02776 -0.02013)" d="M788 -20C1178 -20 1471 263 1471 744C1471 1226 1178 1510 788 1510C397 1510 103 1226 103 744C103 264 397 -20 788 -20ZM788 219C544 219 371 405 371 744C371 1085 544 1271 788 1271C1030 1271 1202 1086 1202 744C1202 404 1030 219 788 219Z"/><path transform="translate(922.52 236) scale(0.02776 -0.02013)" d="M417 1490H150V0H417Z"/><path transform="translate(949.92 236) scale(0.02776 -0.02013)" d="M150 0H422V740C422 823 413 980 403 1164C503 970 559 864 637 739L1102 0H1405V1490H1134V708C1134 617 1140 466 1150 322C1085 471 1020 584 967 669L452 1490H150Z"/><path transform="translate(1004.75 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(1053.94 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(1100.02 236) scale(0.02776 -0.02013)" d="M150 0H1075V225H417V1490H150Z"/><path transform="translate(1143.83 236) scale(0.02776 -0.02013)" d="M417 1490H150V0H417Z"/><path transform="translate(1171.23 236) scale(0.02776 -0.02013)" d="M793 -20C1161 -20 1425 217 1425 600V779H822V569H1166C1161 355 1018 219 794 219C543 219 371 408 371 745C371 1083 547 1271 788 1271C969 1271 1091 1173 1139 1014H1412C1366 1307 1113 1510 785 1510C395 1510 103 1223 103 743C103 272 382 -20 793 -20Z"/><path transform="translate(1225.47 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(1271.56 236) scale(0.02776 -0.02013)" d="M150 0H422V740C422 823 413 980 403 1164C503 970 559 864 637 739L1102 0H1405V1490H1134V708C1134 617 1140 466 1150 322C1085 471 1020 584 967 669L452 1490H150Z"/><path transform="translate(1326.38 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(1375.58 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/></g></svg></a>
     <nav class="nav" aria-label="Seções">
-      <a href="#beneficios">Benefícios</a><a href="#como">Como funciona</a><a href="#apps">Aplicações IA</a><a href="#perguntas">Perguntas</a>
+      <a href="#beneficios">Benefícios</a><a href="#como">Como funciona</a><a href="#apps">Aplicações IA</a><a href="#planos">Planos</a><a href="#perguntas">Perguntas</a>
     </nav>
     <button class="btn cta sm" data-avisar type="button"><svg><use href="#sino"/></svg><span class="lg">Me avise no lançamento</span><span class="ct">Me avise</span></button>
   </div>
@@ -643,7 +663,7 @@ form .btn{grid-column:1/-1;width:100%}
     <span class="k">Como funciona</span>
     <h2>Pronto para usar no primeiro dia.</h2>
     <div class="grade g3">
-      <div class="passo rv"><div class="n">1</div><h3>Cadastre-se</h3><p>Crie sua conta em minutos, sem cartão. São 30 dias grátis para testar tudo do plano Básico.</p></div>
+      <div class="passo rv"><div class="n">1</div><h3>Cadastre-se</h3><p>Crie sua conta em minutos, sem cartão. São 30 dias grátis para testar tudo do plano Essencial.</p></div>
       <div class="passo rv"><div class="n">2</div><h3>Traga suas planilhas</h3><p>Importe tabelas de preço e clientes por Excel ou CSV. Clientes também entram só pelo CNPJ.</p></div>
       <div class="passo rv"><div class="n">3</div><h3>Venda e acompanhe</h3><p>Lance pedidos, acompanhe comissões e receba alertas. O app avisa o que precisa da sua atenção.</p></div>
     </div>
@@ -666,11 +686,44 @@ form .btn{grid-column:1/-1;width:100%}
   </div>
 </section>
 
+<section class="band alt" id="planos">
+  <div class="w">
+    <span class="k">Planos</span>
+    <h2>Comece pelo essencial. Cresça com a IA.</h2>
+    <p class="sub">30 dias grátis, sem cartão. Os 500 primeiros representantes garantem o preço de fundador por 12 meses.</p>
+    <div class="pl3">
+      <div class="pln top rv"><span class="tg">Preço de fundador · 500 vagas</span>
+        <h3>Essencial</h3><div class="ds">Pedidos, comissões, agenda, clientes, financeiro e relatórios, no celular e no computador.</div>
+        <div class="de">de <s>R$ 99,90</s> por</div>
+        <div class="pr">R$ 69,90<small>/mês</small></div>
+        <div class="ob">travado por 12 meses · ou R$ 699 no anual (12× de R$ 58,25)</div>
+        <ul><li>Representadas e clientes ilimitados</li><li>Comissões previstas e alerta de atraso</li><li>Pedido profissional em PDF</li><li>Importação de planilhas e cliente pelo CNPJ</li><li>Exporte tudo em Excel quando quiser</li></ul>
+        <button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Garantir preço de fundador</button>
+      </div>
+      <div class="pln soon rv"><span class="tg eb">Em breve</span>
+        <h3>Pro</h3><div class="ds">Tudo do Essencial + as aplicações com inteligência artificial.</div>
+        <div class="pr">R$ 149,90<small>/mês</small></div>
+        <div class="ob">fundadores têm condição especial no upgrade</div>
+        <ul><li>Assistente de Pedidos com IA</li><li>RotaSeller: rota de visitas, hotéis, combustível e restaurantes</li><li>Tudo do Essencial</li></ul>
+        <button class="btn lin" data-avisar type="button">Quero ser avisado</button>
+      </div>
+      <div class="pln soon rv"><span class="tg eb">Em breve</span>
+        <h3>Equipe</h3><div class="ds">Tudo do Pro, para escritórios com prepostos e assistentes.</div>
+        <div class="pr">R$ 249,90<small>/mês</small></div>
+        <div class="ob">a partir de · mais usuários sob consulta</div>
+        <ul><li>Prepostos com acesso por tela</li><li>Cada preposto vê só os clientes dele</li><li>Tudo do Pro</li></ul>
+        <button class="btn lin" data-avisar type="button">Quero ser avisado</button>
+      </div>
+    </div>
+    <div class="selo-f"><span><b>30 dias grátis</b> sem cartão</span>·<span>Pix, boleto ou cartão</span>·<span>Cancele quando quiser</span>·<span>Seus dados são seus</span></div>
+  </div>
+</section>
+
 <section class="band" id="perguntas">
   <div class="w">
     <span class="k">Perguntas frequentes</span>
     <h2>Ficou alguma dúvida?</h2>
-    <div class="faq"><details><summary>Quando o app será lançado?</summary><p>Em dezembro de 2026. Quem faz o pré-cadastro recebe o aviso primeiro, com acesso antecipado.</p></details><details><summary>Vou precisar cadastrar cartão para testar?</summary><p>Não. Você usa 30 dias com tudo do plano Básico. Só escolhe a forma de pagamento se quiser continuar.</p></details><details><summary>Quanto vai custar?</summary><p>Os planos começam em R$ 97 por mês, com desconto no plano anual. Pague por Pix, boleto ou cartão.</p></details><details><summary>Funciona para mais de uma fábrica?</summary><p>Sim, quantas representadas você tiver, cada uma com a própria regra de comissão, prazo de pagamento e tabela de preço.</p></details><details><summary>Consigo usar no celular?</summary><p>Sim. O app funciona no navegador do celular: você lança o pedido, consulta a carteira e vê a agenda do dia.</p></details><details><summary>Posso trazer minhas planilhas?</summary><p>Sim. Tabelas de preço e clientes entram por planilha Excel ou CSV, e os clientes também pelo CNPJ.</p></details><details><summary>Meus dados ficam seguros?</summary><p>Sim. Seguimos a LGPD, fazemos cópia de segurança diária e você pode baixar ou excluir seus dados quando quiser.</p></details><details><summary>O que é o RotaSeller?</summary><p>É a aplicação de rotas do REP CONTROL TEX. Você informa a cidade e o bairro; ela mostra no mapa as empresas do seu segmento pelo CNPJ, monta a melhor ordem de visitas e sugere posto, restaurante e hotel mais em conta no caminho.</p></details><details><summary>Como funciona o Assistente de Pedidos?</summary><p>Você conta o que vendeu, por texto ou áudio. A assistente monta o pedido com a tabela da fábrica, pergunta o que faltar e só envia para a fábrica, o cliente e você depois da sua confirmação.</p></details><details><summary>Posso cancelar quando quiser?</summary><p>Sim, pela própria tela e sem multa. Você usa até o fim do período pago.</p></details></div>
+    <div class="faq"><details><summary>Quando o app será lançado?</summary><p>Em dezembro de 2026. Quem faz o pré-cadastro recebe o aviso primeiro, com acesso antecipado.</p></details><details><summary>Vou precisar cadastrar cartão para testar?</summary><p>Não. Você usa 30 dias com tudo do plano Básico. Só escolhe a forma de pagamento se quiser continuar.</p></details><details><summary>Quanto vai custar?</summary><p>O plano Essencial custa R$ 99,90 por mês. Os 500 primeiros representantes pagam o preço de fundador: R$ 69,90 por mês, travado por 12 meses (ou R$ 699 no plano anual). Pague por Pix, boleto ou cartão.</p></details><details><summary>O que é o preço de fundador?</summary><p>É a condição de lançamento para os 500 primeiros cadastros: R$ 69,90 por mês em vez de R$ 99,90, garantido por 12 meses a partir da primeira mensalidade. Quem faz o pré-cadastro agora é avisado primeiro quando as vagas abrirem.</p></details><details><summary>E as aplicações com IA?</summary><p>O Assistente de Pedidos com IA e o RotaSeller chegam no plano Pro (R$ 149,90 por mês). Fundadores terão condição especial no upgrade.</p></details><details><summary>Funciona para mais de uma fábrica?</summary><p>Sim, quantas representadas você tiver, cada uma com a própria regra de comissão, prazo de pagamento e tabela de preço.</p></details><details><summary>Consigo usar no celular?</summary><p>Sim. O app funciona no navegador do celular: você lança o pedido, consulta a carteira e vê a agenda do dia.</p></details><details><summary>Posso trazer minhas planilhas?</summary><p>Sim. Tabelas de preço e clientes entram por planilha Excel ou CSV, e os clientes também pelo CNPJ.</p></details><details><summary>Meus dados ficam seguros?</summary><p>Sim. Seguimos a LGPD, fazemos cópia de segurança diária e você pode baixar ou excluir seus dados quando quiser.</p></details><details><summary>O que é o RotaSeller?</summary><p>É a aplicação de rotas do REP CONTROL TEX. Você informa a cidade e o bairro; ela mostra no mapa as empresas do seu segmento pelo CNPJ, monta a melhor ordem de visitas e sugere posto, restaurante e hotel mais em conta no caminho.</p></details><details><summary>Como funciona o Assistente de Pedidos?</summary><p>Você conta o que vendeu, por texto ou áudio. A assistente monta o pedido com a tabela da fábrica, pergunta o que faltar e só envia para a fábrica, o cliente e você depois da sua confirmação.</p></details><details><summary>Posso cancelar quando quiser?</summary><p>Sim, pela própria tela e sem multa. Você usa até o fim do período pago.</p></details></div>
   </div>
 </section>
 
@@ -712,7 +765,7 @@ form .btn{grid-column:1/-1;width:100%}
     </div>
     <div>
       <h4>Navegue</h4>
-      <ul><li><a href="#beneficios">Benefícios</a></li><li><a href="#como">Como funciona</a></li><li><a href="#apps">Aplicações IA</a></li><li><a href="#perguntas">Perguntas</a></li></ul>
+      <ul><li><a href="#beneficios">Benefícios</a></li><li><a href="#como">Como funciona</a></li><li><a href="#apps">Aplicações IA</a></li><li><a href="#planos">Planos</a></li><li><a href="#perguntas">Perguntas</a></li></ul>
     </div>
     <div>
       <h4>Lançamento</h4>
@@ -739,6 +792,7 @@ form .btn{grid-column:1/-1;width:100%}
         <div class="cp"><label for="f-seg">Segmento <em>*</em></label><select id="f-seg" name="Segmento" required><option value="">Selecione</option><option>Malharia</option><option>Tecidos planos</option><option>Jeans e denim</option><option>Fios e linhas</option><option>Cama, mesa e banho</option><option>Aviamentos</option><option>Confecção e vestuário</option><option>Estamparia e beneficiamento</option><option>Moda praia e fitness</option><option>Outro</option></select></div>
         <div class="cp"><label for="f-rep">Quantas representadas?</label><select id="f-rep" name="Representadas"><option value="">Selecione</option><option>1</option><option>2 a 3</option><option>4 a 6</option><option>7 ou mais</option></select></div>
         <input class="mel" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="Parceiro" id="f-parc" value="">
         <label class="ok-lgpd"><input id="f-lgpd" type="checkbox" required> <span>Autorizo a ProfileID a usar estes dados para me avisar sobre o lançamento do REP CONTROL TEX. Posso pedir a exclusão a qualquer momento pelo e-mail contato@profileid.com.br. Veja a <a href="/privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label>
         <p class="err" id="erro" role="alert"></p>
         <button class="btn cta" type="submit" id="enviar"><svg><use href="#sino"/></svg>Quero ser avisado</button>
@@ -797,6 +851,19 @@ ioPalco.observe(palco);
 const dlg = document.getElementById("dlg");
 const form = document.getElementById("pre");
 const erro = document.getElementById("erro");
+// Código do parceiro / campanha (?ref=, utm_source, utm_campaign): guardado 90 dias neste navegador
+const PARC = (() => {
+  const q = new URLSearchParams(location.search), limpa = (v) => (v || "").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 60);
+  const novo = limpa(q.get("ref") || q.get("parceiro") || q.get("utm_source"));
+  const camp = limpa(q.get("utm_campaign"));
+  try {
+    const salvo = JSON.parse(localStorage.getItem("rct_ref") || "null");
+    if (novo) { const v = { ref: novo + (camp ? "/" + camp : ""), ate: Date.now() + 90 * 864e5 }; localStorage.setItem("rct_ref", JSON.stringify(v)); return v.ref; }
+    if (salvo && salvo.ate > Date.now()) return salvo.ref;
+  } catch {}
+  return novo;
+})();
+if (PARC) { const h = document.getElementById("f-parc"); if (h) h.value = PARC; }
 const abrir = () => {
   document.getElementById("passo-form").hidden = false;
   document.getElementById("passo-ok").hidden = true;
