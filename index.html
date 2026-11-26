@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REP CONTROL TEX</title>
+<meta name="description" content="Gestão completa para representantes comerciais do setor têxtil: pedidos, comissões, agenda, clientes e financeiro num só lugar. Faça seu pré-cadastro e seja avisado no lançamento.">
+<meta property="og:title" content="REP CONTROL TEX · Gestão inteligente para representantes têxteis">
+<meta property="og:description" content="Pedidos, comissões, agenda e financeiro num só lugar. Pré-cadastro aberto.">
+<meta name="theme-color" content="#071B44">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20432%20372%22%20style%3D%22--rc-r0%3A%232B6CF0%3B--rc-r1%3A%231C2A47%3B--rc-r2%3A%230E1626%3B--rc-r3%3A%238EA3C8%22%3E%3Cg%20transform%3D%22translate%280%206%29%20scale%280.45%29%22%3E%3Cdefs%3E%0A%3ClinearGradient%20id%3D%22rcsb%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20style%3D%22stop-color%3Avar%28--rc-r0%29%22/%3E%3Cstop%20offset%3D%22.33%22%20style%3D%22stop-color%3Avar%28--rc-r1%29%22/%3E%3Cstop%20offset%3D%22.55%22%20style%3D%22stop-color%3Avar%28--rc-r2%29%22/%3E%3Cstop%20offset%3D%22.8%22%20style%3D%22stop-color%3Avar%28--rc-r3%29%22/%3E%3Cstop%20offset%3D%221%22%20style%3D%22stop-color%3Avar%28--rc-r2%29%22/%3E%3C/linearGradient%3E%0A%3ClinearGradient%20id%3D%22rcsl%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20style%3D%22stop-color%3Avar%28--rc-r3%29%22/%3E%3Cstop%20offset%3D%22.45%22%20style%3D%22stop-color%3Avar%28--rc-r1%29%22/%3E%3Cstop%20offset%3D%221%22%20style%3D%22stop-color%3Avar%28--rc-r2%29%22/%3E%3C/linearGradient%3E%0A%3ClinearGradient%20id%3D%22rcse%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231E5BF5%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230A2A8F%22/%3E%3C/linearGradient%3E%0A%3ClinearGradient%20id%3D%22rcsd%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2322D3FF%22/%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%231F6BF0%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230B3FC4%22/%3E%3C/linearGradient%3E%0A%3ClinearGradient%20id%3D%22rcsf%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%220%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%231450E0%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23061E66%22/%3E%3C/linearGradient%3E%0A%3C/defs%3E%0A%3Cpath%20fill%3D%22url%28%23rcsb%29%22%20d%3D%22M40%2062%20Q40%2045%2057%2045%20L560%2045%20C705%2045%20800%20140%20800%20268%20C800%20362%20755%20432%20682%20478%20L858%20726%20Q862%20735%20851%20735%20L692%20735%20Q684%20735%20679%20728%20L392%20382%20Q386%20370%20399%20370%20L518%20368%20C578%20366%20614%20330%20614%20284%20C614%20236%20578%20201%20524%20201%20L84%20201%20Q40%20201%2040%20160%20Z%22/%3E%0A%3Cpath%20fill%3D%22url%28%23rcsl%29%22%20opacity%3D%22.55%22%20d%3D%22M392%20382%20Q386%20370%20399%20370%20L540%20368%20L682%20478%20L858%20726%20Q862%20735%20851%20735%20L692%20735%20Q684%20735%20679%20728%20Z%22/%3E%0A%3Cpath%20fill%3D%22url%28%23rcse%29%22%20d%3D%22M44%2050%20L200%20196%20L84%20201%20Q40%20201%2040%20160%20L40%2058%20Z%22/%3E%0A%3Cpath%20fill%3D%22url%28%23rcsf%29%22%20d%3D%22M262%20258%20L120%20410%20L120%20728%20Q120%20735%20128%20735%20L634%20735%20Q645%20735%20638%20726%20Z%22/%3E%0A%3Cpath%20fill%3D%22url%28%23rcsd%29%22%20d%3D%22M262%20258%20L262%20600%20L634%20735%20Q645%20735%20638%20726%20Z%22/%3E%0A%3Cpath%20fill%3D%22%230B2E9E%22%20opacity%3D%22.55%22%20d%3D%22M262%20600%20L124%20733%20L634%20735%20Z%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confiante, direta, de quem conhece o balcão da fábrica e a estrada do representante.
+   IDEA: o pedido de venda que vira dinheiro conferido — a página se comporta como o "talão de pedido" que finalmente fecha a conta.
+   PICTURE: o próprio app em uso (painel + celular com pedido), sobre uma trama de fios em diagonal.
+   COLOUR and TYPE: marinho #071B44 dominante, azul da marca #1F56F0 de apoio, ciano #22D3FF como acento; Archivo 900 + Manrope.
+   LAYOUT: faixas cheias alternando marinho e branco, vitrines de recursos com telas grandes, formulário em diálogo. */
+:root{color-scheme:light dark;
+  --navy:#071B44;--navy2:#0B2A66;--brand:#1F56F0;--brand-d:#1743C4;--ciano:#22D3FF;--claro:#8DB2FF;
+  --bg:light-dark(#FFFFFF,#0A1224);--alt:light-dark(#F3F6FC,#0E1830);--card:light-dark(#FFFFFF,#111D38);
+  --ink:light-dark(#0B1428,#EAF0FA);--muted:light-dark(#53607A,#9EABC4);--line:light-dark(#DFE5F0,#22304F);
+  --ok:light-dark(#1C7148,#5FD49A);--okbg:light-dark(#E6F4EC,#123323);--warn:light-dark(#8A5A12,#F2C46B);--warnbg:light-dark(#FFF4DD,#33270F);--bad:light-dark(#B42318,#FF8A80);--badbg:light-dark(#FDECEA,#3A1512);
+  --rc-r0:#2B6CF0;--rc-r1:#1C2A47;--rc-r2:#0E1626;--rc-r3:#8EA3C8;--rc-tinta:light-dark(#0B1428,#F2F5FB);--rc-tag:light-dark(#1C2A3C,#C9D3E6);
+  --fd:"Archivo","Arial Narrow",system-ui,sans-serif;--fb:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.escuro{--rc-r0:#3D7BFF;--rc-r1:#9FB0CC;--rc-r2:#5F7196;--rc-r3:#EEF3FB;--rc-tinta:#F2F5FB;--rc-tag:#C9D3E6}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--rc-r0:#3D7BFF;--rc-r1:#9FB0CC;--rc-r2:#5F7196;--rc-r3:#EEF3FB}}
+:root[data-theme=dark]{--rc-r0:#3D7BFF;--rc-r1:#9FB0CC;--rc-r2:#5F7196;--rc-r3:#EEF3FB}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 max(4vw,18px)}
+h1,h2,h3{font-family:var(--fd);letter-spacing:-.015em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.06;font-weight:900}
+h3{font-size:20px;line-height:1.2;font-weight:800}
+p{margin:0}
+.sub{color:var(--muted);font-size:17.5px;max-width:640px;margin-top:14px}
+.k{display:inline-block;color:var(--brand);font-weight:800;font-size:14px;margin-bottom:12px}
+.escuro .k{color:var(--ciano)}
+.band{padding:clamp(64px,9vw,112px) 0}
+.alt{background:var(--alt)}
+.escuro{background:var(--navy);color:#EAF0FA}
+.escuro .sub{color:#B5C3DE}
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:12px;border:2px solid transparent;font:800 16px var(--fb);cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .15s,background .15s,box-shadow .15s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.cta{background:var(--brand);color:#fff;box-shadow:0 10px 30px -10px rgba(31,86,240,.7)}
+.btn.cta:hover{background:var(--brand-d);transform:translateY(-1px)}
+.btn.lin{border-color:currentColor;background:transparent;color:inherit}
+.btn.sm{min-height:44px;padding:0 18px;font-size:15px}
+.btn[aria-disabled=true]{opacity:.55;cursor:default}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--ciano);outline-offset:3px}
+/* topo */
+.top{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .w{display:flex;align-items:center;gap:22px;height:72px}
+.logo{display:block;flex:none}.logo svg{display:block;height:46px;width:auto}
+.nav{display:flex;gap:22px;margin-left:auto;font-weight:700;font-size:15px}
+.nav a{text-decoration:none;color:var(--muted)}.nav a:hover{color:var(--ink)}
+/* hero */
+.hero{position:relative;background:radial-gradient(900px 520px at 85% 0%,rgba(31,86,240,.55),transparent 65%),linear-gradient(180deg,#05132F,var(--navy) 55%,var(--navy2));color:#fff;overflow:hidden;padding:clamp(56px,7vw,92px) 0 0}
+.trama{position:absolute;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none}
+.hero>.trama{opacity:.09}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.15fr);gap:clamp(28px,4vw,56px);align-items:center}
+.selo{display:inline-flex;gap:10px;align-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700}
+.selo i{width:9px;height:9px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:pulso 2s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero h1{font-size:clamp(38px,5.4vw,66px);line-height:1.02;font-weight:900;margin:20px 0 18px}
+.hero h1 span{color:var(--claro)}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);color:#C9D6EE;max-width:560px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.prova{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:14px;color:#AFC0DE}
+.prova span{display:inline-flex;align-items:center;gap:7px}.prova svg{width:16px;height:16px;color:#4ADE80}
+.palco{position:relative;height:clamp(380px,44vw,540px)}
+/* telas */
+.desk{position:absolute;left:0;right:13%;bottom:-2px;background:var(--card);color:var(--ink);border-radius:16px 16px 0 0;box-shadow:0 40px 90px -20px rgba(0,0,0,.6);overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+.desk .bar{display:flex;gap:6px;padding:11px 14px;background:var(--alt);border-bottom:1px solid var(--line)}
+.desk .bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dk{display:grid;grid-template-columns:92px minmax(0,1fr);min-height:clamp(300px,34vw,420px)}
+.lat{background:#0B1630;padding:16px 12px;display:flex;flex-direction:column;gap:9px}
+.lat b{display:block;height:9px;border-radius:5px;background:rgba(255,255,255,.16)}.lat b.on{background:#6E9BF2;width:80%}
+.cnt{padding:16px;display:flex;flex-direction:column;gap:12px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.kpis div{border:1px solid var(--line);border-radius:10px;padding:8px 9px;font-size:10.5px;color:var(--muted);line-height:1.3}
+.kpis b{display:block;font:800 14px var(--fd);color:var(--ink);margin-top:3px;white-space:nowrap}
+.graf{border:1px solid var(--line);border-radius:10px;padding:12px 12px 0;height:130px;display:flex;align-items:flex-end;gap:7px}
+.graf i{flex:1;background:var(--navy2);border-radius:4px 4px 0 0;transform-origin:bottom;transform:scaleY(.05);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.graf i.m{background:var(--brand)}
+.vis .graf i{transform:scaleY(1)}
+.alertas{display:flex;flex-direction:column;gap:6px}
+.alertas div{font-size:12px;font-weight:600;border-radius:8px;padding:7px 10px}
+.r{background:var(--badbg);color:var(--bad)}.y{background:var(--warnbg);color:var(--warn)}.g{background:var(--okbg);color:var(--ok)}
+.cel{position:absolute;right:0;bottom:24px;width:clamp(170px,17vw,215px);aspect-ratio:9/18.5;background:#0A0F1C;border-radius:30px;padding:9px;box-shadow:0 30px 70px -10px rgba(0,0,0,.7),inset 0 0 0 2px #2A3550}
+.cel .tl{height:100%;background:var(--card);color:var(--ink);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.cel .hd{background:var(--brand);color:#fff;padding:22px 12px 10px;font-weight:800;font-size:12.5px}
+.cel .hd small{display:block;font-weight:600;opacity:.8;font-size:10.5px}
+.cel .it{display:flex;justify-content:space-between;gap:6px;padding:8px 12px;border-bottom:1px solid var(--line);font-size:10.5px}
+.cel .it b{font-size:10.5px;white-space:nowrap}
+.cel .tt{margin-top:auto;padding:10px 12px;font-size:11px;display:flex;justify-content:space-between;font-weight:800}
+.cel .ok{margin:0 10px 12px;background:var(--brand);color:#fff;border-radius:9px;text-align:center;font-weight:800;font-size:11px;padding:9px}
+.toast{position:absolute;display:flex;gap:10px;align-items:center;background:var(--card);color:var(--ink);border-radius:12px;padding:10px 14px;font-size:13px;font-weight:700;box-shadow:0 18px 40px -12px rgba(0,0,0,.55);border:1px solid var(--line);max-width:270px;line-height:1.3;opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s}
+.toast i{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center}
+.toast i svg{width:17px;height:17px}
+.toast small{display:block;font-weight:600;color:var(--muted);font-size:11.5px}
+.toast.on{opacity:1;transform:none}
+.t1{left:-4%;top:6%}.t2{right:2%;top:-2%}
+/* faixa de segmentos */
+.faixa{background:var(--navy2);color:#CFE0FF;overflow:hidden;border-top:1px solid rgba(255,255,255,.08)}
+.trilho{display:flex;gap:44px;padding:18px 0;width:max-content;animation:corre 38s linear infinite;font-weight:800;font-size:15px}
+.trilho span{display:inline-flex;align-items:center;gap:44px;white-space:nowrap}
+.trilho span::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--ciano)}
+@keyframes corre{to{transform:translateX(-50%)}}
+/* dores */
+.grade{display:grid;gap:16px;margin-top:44px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dor{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.dor .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--badbg);color:var(--bad);margin-bottom:16px}
+.dor .ic svg,.ben .ic svg{width:23px;height:23px}
+.dor p,.ben p{color:var(--muted);font-size:15.5px;margin-top:8px}
+.fecho{margin-top:34px;font:800 clamp(20px,2.3vw,26px)/1.3 var(--fd);max-width:760px}
+.fecho span{color:var(--brand)}
+/* vitrines */
+.vit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center;margin-top:clamp(56px,7vw,96px)}
+.vit:first-of-type{margin-top:48px}
+.vit.inv .txt{order:2}
+.txt h3{font-size:clamp(22px,2.4vw,28px);font-weight:900}
+.txt ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.txt li{display:flex;gap:12px;font-size:16px}
+.txt li svg{flex:none;width:22px;height:22px;color:var(--brand);margin-top:1px}
+.cena{position:relative;background:linear-gradient(150deg,var(--navy2),#05132F);border-radius:22px;padding:clamp(22px,3vw,36px);min-height:340px;display:grid;place-items:center;overflow:hidden}
+.cena .trama{opacity:.12}
+.folha{position:relative;width:100%;max-width:440px;background:var(--card);color:var(--ink);border-radius:14px;box-shadow:0 30px 60px -18px rgba(0,0,0,.6);padding:18px;font-size:13.5px}
+.folha header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.folha header b{font:800 16px var(--fd)}
+.chip{display:inline-flex;font-size:11.5px;font-weight:800;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.ln{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.ln span:last-child{font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ln small{color:var(--muted);display:block;font-size:12px}
+.tot{display:flex;justify-content:space-between;padding-top:12px;margin-top:4px;border-top:2px solid var(--ink);font:800 17px var(--fd)}
+.barra{height:10px;border-radius:6px;background:var(--alt);overflow:hidden;margin-top:6px}
+.barra i{display:block;height:100%;border-radius:6px;background:var(--brand);width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.vis .barra i{width:var(--p)}
+.dia{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line);align-items:start}
+.dia time{font:800 15px var(--fd);color:var(--brand)}
+.dia b{display:block}.dia small{color:var(--muted)}
+/* benefícios */
+.ben{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.ben:hover{transform:translateY(-3px);border-color:var(--brand);box-shadow:0 20px 40px -24px rgba(31,86,240,.45)}
+.ben .ic{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);margin-bottom:16px}
+/* IA */
+.iag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.emb{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(34,211,255,.45);color:var(--ciano);border-radius:999px;padding:5px 12px;font-weight:800;font-size:13px;margin-bottom:16px}
+.chat{background:#0D1F4A;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+.msg{max-width:88%;padding:12px 14px;border-radius:14px;font-size:14.5px;line-height:1.45;opacity:0;transform:translateY(8px);transition:opacity .5s,transform .5s}
+.msg.eu{align-self:flex-end;background:var(--brand);color:#fff;border-bottom-right-radius:4px}
+.msg.ia{align-self:flex-start;background:#fff;color:#0B1428;border-bottom-left-radius:4px}
+.msg.ia b{color:var(--brand)}
+.vis .msg{opacity:1;transform:none}
+.vis .msg:nth-child(2){transition-delay:.6s}.vis .msg:nth-child(3){transition-delay:1.2s}.vis .msg:nth-child(4){transition-delay:1.8s}
+/* antes x depois */
+.comp{margin-top:44px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--card)}
+.comp .row{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr)}
+.comp .row>div{padding:16px 20px;border-top:1px solid var(--line);font-size:15.5px}
+.comp .row:first-child>div{border-top:0;font:800 15px var(--fb);background:var(--alt)}
+.comp .row>div:first-child{font-weight:800}
+.comp .row>div:nth-child(2){color:var(--muted)}
+.comp .row>div:nth-child(3){background:color-mix(in srgb,var(--brand) 6%,transparent)}
+.comp .row:first-child>div:nth-child(3){background:var(--brand);color:#fff}
+/* passos */
+.passo{position:relative;padding:28px 24px 24px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.passo .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--brand);color:#fff;font:900 18px var(--fd);margin-bottom:16px}
+.passo p{color:var(--muted);margin-top:8px;font-size:15.5px}
+/* quem faz */
+.quem{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.sel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sel div{border:1px solid var(--line);border-radius:14px;padding:18px;background:var(--card)}
+.sel b{display:block;font:900 clamp(24px,2.6vw,32px) var(--fd);color:var(--brand)}
+.sel span{color:var(--muted);font-size:14.5px}
+/* faq */
+.faq{max-width:860px;margin:40px auto 0;display:grid;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.faq summary{list-style:none;cursor:pointer;padding:18px 54px 18px 20px;font-weight:800;font-size:16.5px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:22px;top:50%;width:10px;height:10px;border-right:2.5px solid var(--brand);border-bottom:2.5px solid var(--brand);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 20px 18px;color:var(--muted)}
+/* final */
+.final{text-align:center;position:relative;overflow:hidden}
+.final h2{font-size:clamp(32px,4.6vw,54px)}
+.final .sub{margin:16px auto 0}
+.final .ctas{justify-content:center}
+/* rodapé */
+.rod{background:#04102A;color:#B5C3DE;padding:56px 0 32px;font-size:15px}
+.rod .w{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+.rod .logo svg{height:52px}
+.rod h4{color:#fff;margin:0 0 12px;font:800 15px var(--fb)}
+.rod a{text-decoration:none}.rod a:hover{color:#fff}
+.rod ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.feito{margin-top:16px;color:#fff;font-weight:700}
+.feito strong{color:var(--ciano)}
+.base{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:22px;margin-top:8px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:13.5px;color:#8EA0C2}
+/* diálogo */
+dialog{border:0;padding:0;border-radius:20px;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--card);color:var(--ink);box-shadow:0 40px 100px -20px rgba(0,0,0,.6)}
+dialog::backdrop{background:rgba(4,16,42,.72);backdrop-filter:blur(4px)}
+.dlg{padding:28px clamp(20px,4vw,32px) 26px;position:relative}
+.dlg h3{font-size:clamp(22px,3vw,27px);font-weight:900;padding-right:40px}
+.dlg .sub{font-size:15.5px;margin-top:8px}
+.x{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:12px;border:0;background:var(--alt);color:var(--ink);cursor:pointer;font-size:22px;line-height:1}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.cp{display:flex;flex-direction:column;gap:6px}.cp.full{grid-column:1/-1}
+label{font-weight:700;font-size:14px}
+label em{color:var(--bad);font-style:normal}
+input,select{width:100%;min-height:48px;border:1.5px solid var(--line);border-radius:11px;padding:0 14px;font:500 16px var(--fb);background:var(--bg);color:var(--ink)}
+input:focus,select:focus{border-color:var(--brand)}
+input[aria-invalid=true],select[aria-invalid=true]{border-color:var(--bad)}
+.ok-lgpd{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--muted);font-weight:500}
+.ok-lgpd input{width:22px;min-height:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--brand)}
+.mel{position:absolute;left:-9999px}
+.err{grid-column:1/-1;color:var(--bad);font-size:14px;font-weight:700;min-height:0}
+form .btn{grid-column:1/-1;width:100%}
+.feitoo{text-align:center;padding:10px 0 4px}
+.feitoo .ck{width:72px;height:72px;margin:6px auto 16px;border-radius:50%;background:var(--okbg);color:var(--ok);display:grid;place-items:center}
+.feitoo .ck svg{width:38px;height:38px}
+/* revelar */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.vis{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.msg,.toast{opacity:1;transform:none}.graf i{transform:none}.barra i{width:var(--p)}}
+/* larguras */
+.ct{display:none}
+@media (max-width:600px){.lg{display:none}.ct{display:inline}}
+@media (max-width:1020px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{display:none}.top .btn{margin-left:auto}}
+@media (max-width:900px){.hero .w,.vit,.iag,.quem{grid-template-columns:minmax(0,1fr)}.vit.inv .txt{order:0}.palco{height:auto;min-height:420px;margin-top:8px}.g3{grid-template-columns:minmax(0,1fr)}.rod .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rod .w>div:first-child{grid-column:1/-1}}
+@media (max-width:600px){.logo svg{height:38px}.top .w{height:64px}.top .btn{padding:0 14px;font-size:14px}.g4{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.dk{grid-template-columns:minmax(0,1fr)}.lat{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.desk{right:0}.cel{width:150px;bottom:12px}.t1{left:0;top:2%}.t2{display:none}.comp .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.comp .row>div:first-child{grid-column:1/-1;padding-bottom:4px;border-top:1px solid var(--line)}.comp .row>div:nth-child(2),.comp .row>div:nth-child(3){border-top:0;padding-top:6px}.comp .row:first-child>div:first-child{display:none}.rod .w{grid-template-columns:minmax(0,1fr)}.ctas .btn{width:100%}.sel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="fios" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-32)">
+      <path d="M0 7h28M0 21h28" stroke="#8DB2FF" stroke-width="1.4"/>
+      <path d="M7 0v28M21 0v28" stroke="#22D3FF" stroke-width=".8" stroke-dasharray="7 7"/>
+    </pattern>
+    <symbol id="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="sino" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 1112 0v5l1.5 2h-15zM10 20.5a2 2 0 004 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="w">
+    <a class="logo" href="#inicio" aria-label="REP CONTROL TEX, início"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1740 372" role="img" aria-hidden="true"><g transform="translate(0 6) scale(0.45)"><defs>
+<linearGradient id="rcvb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--rc-r0)"/><stop offset=".33" style="stop-color:var(--rc-r1)"/><stop offset=".55" style="stop-color:var(--rc-r2)"/><stop offset=".8" style="stop-color:var(--rc-r3)"/><stop offset="1" style="stop-color:var(--rc-r2)"/></linearGradient>
+<linearGradient id="rcvl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--rc-r3)"/><stop offset=".45" style="stop-color:var(--rc-r1)"/><stop offset="1" style="stop-color:var(--rc-r2)"/></linearGradient>
+<linearGradient id="rcve" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E5BF5"/><stop offset="1" stop-color="#0A2A8F"/></linearGradient>
+<linearGradient id="rcvd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3FF"/><stop offset=".5" stop-color="#1F6BF0"/><stop offset="1" stop-color="#0B3FC4"/></linearGradient>
+<linearGradient id="rcvf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1450E0"/><stop offset="1" stop-color="#061E66"/></linearGradient>
+</defs>
+<path fill="url(#rcvb)" d="M40 62 Q40 45 57 45 L560 45 C705 45 800 140 800 268 C800 362 755 432 682 478 L858 726 Q862 735 851 735 L692 735 Q684 735 679 728 L392 382 Q386 370 399 370 L518 368 C578 366 614 330 614 284 C614 236 578 201 524 201 L84 201 Q40 201 40 160 Z"/>
+<path fill="url(#rcvl)" opacity=".55" d="M392 382 Q386 370 399 370 L540 368 L682 478 L858 726 Q862 735 851 735 L692 735 Q684 735 679 728 Z"/>
+<path fill="url(#rcve)" d="M44 50 L200 196 L84 201 Q40 201 40 160 L40 58 Z"/>
+<path fill="url(#rcvf)" d="M262 258 L120 410 L120 728 Q120 735 128 735 L634 735 Q645 735 638 726 Z"/>
+<path fill="url(#rcvd)" d="M262 258 L262 600 L634 735 Q645 735 638 726 Z"/>
+<path fill="#0B2E9E" opacity=".55" d="M262 600 L124 733 L634 735 Z"/></g><defs><linearGradient id="rcvrep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F5CFF"/><stop offset="1" stop-color="#0634C8"/></linearGradient>
+<linearGradient id="rcvtx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A66FF"/><stop offset="1" stop-color="#0A2A9C"/></linearGradient>
+<linearGradient id="rcvln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1F56F0" stop-opacity="0"/><stop offset=".5" stop-color="#1F56F0"/><stop offset="1" stop-color="#1F56F0" stop-opacity="0"/></linearGradient></defs>
+<g fill="url(#rcvrep)"><path transform="translate(376.00 152) scale(0.07380 -0.07651)" d="M80 0H496V466H682L905 0H1338L1065 556C1210 642 1292 785 1292 970C1292 1289 1069 1490 713 1490H80ZM496 788V1152H682C807 1152 886 1079 886 970C886 861 807 788 682 788Z"/><path transform="translate(476.58 152) scale(0.07380 -0.07651)" d="M80 0H1234V352H496V574H1177V914H496V1138H1234V1490H80Z"/><path transform="translate(572.07 152) scale(0.07380 -0.07651)" d="M80 0H496V450H713C1069 450 1292 651 1292 970C1292 1289 1069 1490 713 1490H80ZM496 792V1148H682C807 1148 886 1079 886 970C886 861 807 792 682 792Z"/></g><g fill="var(--rc-tinta)"><path transform="translate(681.00 152) scale(0.07158 -0.07651)" d="M764 -24C1145 -24 1414 208 1456 560H1037C1011 420 915 336 772 336C569 336 460 484 460 744C460 1005 570 1154 772 1154C915 1154 1012 1069 1037 928H1456C1415 1280 1145 1514 764 1514C357 1514 40 1242 40 744C40 250 357 -24 764 -24Z"/><path transform="translate(787.94 152) scale(0.07158 -0.07651)" d="M764 -24C1169 -24 1488 247 1488 744C1488 1242 1169 1514 764 1514C357 1514 40 1242 40 744C40 250 357 -24 764 -24ZM764 336C569 336 460 487 460 744C460 1002 569 1154 764 1154C960 1154 1068 1002 1068 744C1068 487 960 336 764 336Z"/><path transform="translate(897.31 152) scale(0.07158 -0.07651)" d="M80 0H496V544C496 604 496 721 491 855C561 726 627 611 669 544L1008 0H1432V1490H1016V944C1016 873 1017 752 1021 631C963 738 902 849 867 905L504 1490H80Z"/><path transform="translate(1005.54 152) scale(0.07158 -0.07651)" d="M40 1138H464V0H880V1138H1304V1490H40Z"/><path transform="translate(1101.74 152) scale(0.07158 -0.07651)" d="M80 0H496V466H682L905 0H1338L1065 556C1210 642 1292 785 1292 970C1292 1289 1069 1490 713 1490H80ZM496 788V1152H682C807 1152 886 1079 886 970C886 861 807 788 682 788Z"/><path transform="translate(1199.31 152) scale(0.07158 -0.07651)" d="M764 -24C1169 -24 1488 247 1488 744C1488 1242 1169 1514 764 1514C357 1514 40 1242 40 744C40 250 357 -24 764 -24ZM764 336C569 336 460 487 460 744C460 1002 569 1154 764 1154C960 1154 1068 1002 1068 744C1068 487 960 336 764 336Z"/><path transform="translate(1308.68 152) scale(0.07158 -0.07651)" d="M80 0H1138V352H496V1490H80Z"/></g>
+<rect x="1408" y="32" width="318" height="126" rx="22" fill="url(#rcvtx)" transform="skewX(-12) translate(20.2 0)"/>
+<g fill="#FFFFFF"><g transform="translate(1469.9 132.0)"><path transform="translate(0.00 0) scale(0.04966 -0.04966)" d="M141 1138H565L377 0H793L981 1138H1405L1464 1490H200Z"/><path transform="translate(66.80 0) scale(0.04966 -0.04966)" d="M-7 0H1147L1205 352H467L504 574H1185L1241 914H560L597 1138H1335L1393 1490H240Z"/><path transform="translate(130.82 0) scale(0.04966 -0.04966)" d="M-87 0H393L606 256C658 317 706 378 754 439C781 378 809 317 838 256L958 0H1431L1033 773L1620 1490H1150L996 1296C945 1231 895 1165 846 1100C818 1165 791 1231 762 1296L676 1490H220L577 762Z"/></g></g>
+<rect x="368" y="222" width="190" height="4" rx="2" fill="url(#rcvln)"/><rect x="1440" y="222" width="230" height="4" rx="2" fill="url(#rcvln)"/>
+<g fill="var(--rc-tag)"><path transform="translate(590.00 236) scale(0.02776 -0.02013)" d="M793 -20C1161 -20 1425 217 1425 600V779H822V569H1166C1161 355 1018 219 794 219C543 219 371 408 371 745C371 1083 547 1271 788 1271C969 1271 1091 1173 1139 1014H1412C1366 1307 1113 1510 785 1510C395 1510 103 1223 103 743C103 272 382 -20 793 -20Z"/><path transform="translate(644.24 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(690.33 236) scale(0.02776 -0.02013)" d="M673 -23C1029 -23 1237 156 1237 418C1237 678 1020 793 799 846L660 882C539 912 406 962 406 1087C406 1200 508 1283 676 1283C837 1283 945 1209 958 1082H1217C1210 1331 998 1510 680 1510C368 1510 136 1334 136 1071C136 861 283 735 532 671L701 627C862 585 970 536 970 420C970 292 847 205 671 205C503 205 370 281 358 438H95C107 144 326 -23 673 -23Z"/><path transform="translate(738.96 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(788.16 236) scale(0.02776 -0.02013)" d="M50 0H342L464 369H1021L1148 0H1441L909 1490H570ZM535 584 598 774C639 907 684 1074 737 1282C792 1076 839 911 883 774L948 584ZM881 1664C992 1664 1069 1756 1072 1911H923C918 1848 900 1819 859 1819C791 1819 728 1915 608 1915C489 1915 419 1822 415 1670H567C569 1721 589 1761 628 1761C687 1761 762 1664 881 1664Z"/><path transform="translate(841.18 236) scale(0.02776 -0.02013)" d="M788 -20C1178 -20 1471 263 1471 744C1471 1226 1178 1510 788 1510C397 1510 103 1226 103 744C103 264 397 -20 788 -20ZM788 219C544 219 371 405 371 744C371 1085 544 1271 788 1271C1030 1271 1202 1086 1202 744C1202 404 1030 219 788 219Z"/><path transform="translate(922.52 236) scale(0.02776 -0.02013)" d="M417 1490H150V0H417Z"/><path transform="translate(949.92 236) scale(0.02776 -0.02013)" d="M150 0H422V740C422 823 413 980 403 1164C503 970 559 864 637 739L1102 0H1405V1490H1134V708C1134 617 1140 466 1150 322C1085 471 1020 584 967 669L452 1490H150Z"/><path transform="translate(1004.75 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(1053.94 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(1100.02 236) scale(0.02776 -0.02013)" d="M150 0H1075V225H417V1490H150Z"/><path transform="translate(1143.83 236) scale(0.02776 -0.02013)" d="M417 1490H150V0H417Z"/><path transform="translate(1171.23 236) scale(0.02776 -0.02013)" d="M793 -20C1161 -20 1425 217 1425 600V779H822V569H1166C1161 355 1018 219 794 219C543 219 371 408 371 745C371 1083 547 1271 788 1271C969 1271 1091 1173 1139 1014H1412C1366 1307 1113 1510 785 1510C395 1510 103 1223 103 743C103 272 382 -20 793 -20Z"/><path transform="translate(1225.47 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(1271.56 236) scale(0.02776 -0.02013)" d="M150 0H422V740C422 823 413 980 403 1164C503 970 559 864 637 739L1102 0H1405V1490H1134V708C1134 617 1140 466 1150 322C1085 471 1020 584 967 669L452 1490H150Z"/><path transform="translate(1326.38 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(1375.58 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/></g></svg></a>
+    <nav class="nav" aria-label="Seções">
+      <a href="#beneficios">Benefícios</a><a href="#como">Como funciona</a><a href="#ia">Assistente IA</a><a href="#perguntas">Perguntas</a>
+    </nav>
+    <button class="btn cta sm" data-avisar type="button"><svg><use href="#sino"/></svg><span class="lg">Me avise no lançamento</span><span class="ct">Me avise</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <svg class="trama" aria-hidden="true"><rect width="100%" height="100%" fill="url(#fios)"/></svg>
+  <div class="w">
+    <div class="rv">
+      <span class="selo"><i></i>Pré-cadastro aberto · lançamento em breve</span>
+      <h1>Você vende. <span>O app cuida do resto.</span></h1>
+      <p class="lead">Pedidos, comissões, agenda, clientes e financeiro da sua representação têxtil num só lugar — no computador e no celular, na hora da visita.</p>
+      <div class="ctas">
+        <button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Quero ser avisado no lançamento</button>
+        <a class="btn lin" data-app href="#beneficios">Ver o que o app faz</a>
+      </div>
+      <div class="prova">
+        <span><svg><use href="#ok"/></svg>30 dias grátis, sem cartão</span>
+        <span><svg><use href="#ok"/></svg>Quantas representadas você tiver</span>
+        <span><svg><use href="#ok"/></svg>Seus dados protegidos (LGPD)</span>
+      </div>
+    </div>
+    <div class="palco rv" aria-label="Exemplo das telas do app" role="img">
+      <div class="desk">
+        <div class="bar"><i></i><i></i><i></i></div>
+        <div class="dk">
+          <div class="lat"><b class="on"></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+          <div class="cnt">
+            <div class="kpis">
+              <div>Vendas do mês<b data-conta="186420" data-pre="R$ ">R$ 186.420</b></div>
+              <div>Comissão a receber<b data-conta="9321" data-pre="R$ ">R$ 9.321</b></div>
+              <div>Pedidos<b data-conta="64">64</b></div>
+              <div>Meta<b data-conta="87" data-pos="%">87%</b></div>
+            </div>
+            <div class="graf"><i style="height:38%;transition-delay:0ms"></i><i style="height:52%;transition-delay:60ms"></i><i style="height:47%;transition-delay:120ms"></i><i style="height:60%;transition-delay:180ms"></i><i style="height:55%;transition-delay:240ms"></i><i style="height:71%;transition-delay:300ms"></i><i style="height:66%;transition-delay:360ms"></i><i style="height:78%;transition-delay:420ms"></i><i style="height:72%;transition-delay:480ms"></i><i style="height:85%;transition-delay:540ms"></i><i style="height:80%;transition-delay:600ms"></i><i class="m" style="height:92%;transition-delay:660ms"></i></div>
+            <div class="alertas">
+              <div class="r">Vale Azul: comissão atrasada há 6 dias</div>
+              <div class="y">3 clientes sem compra há 60 dias</div>
+              <div class="g">R$ 12.840 entram nos próximos 7 dias</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="cel">
+        <div class="tl">
+          <div class="hd">Novo pedido<small>Confecções Aurora · Blumenau/SC</small></div>
+          <div class="it"><span>Malha PV 30/1 · 120 kg</span><b>R$ 4.680</b></div>
+          <div class="it"><span>Moletom flanelado · 80 kg</span><b>R$ 3.920</b></div>
+          <div class="it"><span>Ribana 2×1 · 25 kg</span><b>R$ 1.075</b></div>
+          <div class="it"><span>Prazo</span><b>30/60/90</b></div>
+          <div class="tt"><span>Total</span><span>R$ 9.675</span></div>
+          <div class="ok">Enviar para a fábrica</div>
+        </div>
+      </div>
+      <div class="toast t1"><i class="g"><svg><use href="#ok"/></svg></i><div>Pedido enviado<small>Fábrica, cliente e você recebem a cópia</small></div></div>
+      <div class="toast t2"><i class="y"><svg><use href="#sino"/></svg></i><div>Retorno hoje às 15h<small>Têxtil Serra Verde</small></div></div>
+    </div>
+  </div>
+  <div class="faixa" aria-hidden="true"><div class="trilho"><span>Malharias</span><span>Tecidos planos</span><span>Jeans e denim</span><span>Fios e linhas</span><span>Cama, mesa e banho</span><span>Aviamentos</span><span>Confecção</span><span>Estamparia</span><span>Tinturaria e beneficiamento</span><span>Moda praia e fitness</span><span>Malharias</span><span>Tecidos planos</span><span>Jeans e denim</span><span>Fios e linhas</span><span>Cama, mesa e banho</span><span>Aviamentos</span><span>Confecção</span><span>Estamparia</span><span>Tinturaria e beneficiamento</span><span>Moda praia e fitness</span></div></div>
+</section>
+
+<section class="band" id="dores">
+  <div class="w">
+    <span class="k">O dia a dia do representante</span>
+    <h2>Você vende bem. O problema é tudo que vem depois da venda.</h2>
+    <p class="sub">Planilha, caderno, WhatsApp e e-mail não conversam entre si. E é nesse vão que o seu dinheiro escapa.</p>
+    <div class="grade g4"><div class="dor rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg></div><h3>Pedido perdido no WhatsApp</h3><p>Pedido no e-mail, alteração no áudio, tabela de preço antiga. E o desconto que ninguém autorizou.</p></div><div class="dor rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M7 9v.01M17 15v.01"/></svg></div><h3>Comissão sem conferência</h3><p>A fábrica paga o que quer, quando quer. Devolução, estorno e atraso passam sem você perceber.</p></div><div class="dor rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17v.01"/></svg></div><h3>Prazos que escapam</h3><p>Entrega atrasada, retorno esquecido, amostra que não voltou. O cliente percebe antes de você.</p></div><div class="dor rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h16a2 2 0 012 2v9a2 2 0 01-2 2H3z"/><path d="M16 13.5h.01M3 7l12-3v3"/></svg></div><h3>Gastos que somem</h3><p>Combustível, hotel, pedágio e prepostos. No fim do mês sobra menos, e você não sabe por quê.</p></div></div>
+    <p class="fecho rv">No fim do mês você ganha dinheiro, mas não sabe direito quanto, de quem e quando entra. <span>O REP CONTROL TEX foi feito para fechar essa conta.</span></p>
+  </div>
+</section>
+
+<section class="band alt" id="recursos">
+  <div class="w">
+    <span class="k">Na prática</span>
+    <h2>Do pedido na mesa do cliente à comissão na sua conta.</h2>
+
+    <div class="vit rv">
+      <div class="txt">
+        <h3>Pedido profissional em minutos, até no celular</h3>
+        <p class="sub">Monte o pedido na visita com a tabela de preço da fábrica, e ele sai por e-mail para a representada, para o cliente e para você.</p>
+        <ul>
+          <li><svg><use href="#ok"/></svg>Tabela de preço de cada fábrica, com desconto controlado</li>
+          <li><svg><use href="#ok"/></svg>PDF com a sua marca e canhoto de confirmação</li>
+          <li><svg><use href="#ok"/></svg>Alterou o pedido? Vira nova versão, com histórico</li>
+        </ul>
+      </div>
+      <div class="cena"><svg class="trama" aria-hidden="true"><rect width="100%" height="100%" fill="url(#fios)"/></svg>
+        <div class="folha">
+          <header><b>Pedido nº 1.284</b><span class="chip g">Confirmado pela fábrica</span></header>
+          <div class="ln"><span>Tecido plano viscose 1,45 m<small>350 m · R$ 18,90/m</small></span><span>R$ 6.615,00</span></div>
+          <div class="ln"><span>Sarja peletizada 1,60 m<small>220 m · R$ 24,40/m</small></span><span>R$ 5.368,00</span></div>
+          <div class="ln"><span>Desconto autorizado<small>3% · aprovado pela fábrica</small></span><span>− R$ 359,49</span></div>
+          <div class="tot"><span>Total</span><span>R$ 11.623,51</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="vit inv rv">
+      <div class="txt">
+        <h3>Comissão conferida, centavo por centavo</h3>
+        <p class="sub">Saiba quanto cada fábrica deve, quando paga e onde está a diferença. Atraso, estorno e devolução não passam mais despercebidos.</p>
+        <ul>
+          <li><svg><use href="#ok"/></svg>Regra de comissão própria para cada representada</li>
+          <li><svg><use href="#ok"/></svg>Previsão de recebimento com o prazo de cada fábrica</li>
+          <li><svg><use href="#ok"/></svg>Alerta automático de comissão atrasada ou paga a menor</li>
+        </ul>
+      </div>
+      <div class="cena"><svg class="trama" aria-hidden="true"><rect width="100%" height="100%" fill="url(#fios)"/></svg>
+        <div class="folha">
+          <header><b>Comissões de novembro</b><span class="chip y">1 divergência</span></header>
+          <div class="ln"><span>Malharia Vale Azul<small>Esperado R$ 4.210 · pago R$ 3.780</small></span><span class="chip r">− R$ 430</span></div>
+          <div class="ln"><span>Têxtil Serra Verde<small>Pago no prazo</small></span><span class="chip g">R$ 2.960</span></div>
+          <div class="ln"><span>Fios Catarinense<small>Vence em 5 dias</small></span><span>R$ 2.151</span></div>
+          <div style="margin-top:12px;font-weight:700">Recebido no mês <span style="float:right">72%</span></div>
+          <div class="barra"><i style="--p:72%"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="vit rv">
+      <div class="txt">
+        <h3>Agenda que lembra por você</h3>
+        <p class="sub">Visitas, retornos, entregas e amostras do dia numa tela só. O app avisa antes que o cliente perceba o atraso.</p>
+        <ul>
+          <li><svg><use href="#ok"/></svg>Clientes parados e momento certo da recompra</li>
+          <li><svg><use href="#ok"/></svg>Amostras enviadas e que precisam voltar</li>
+          <li><svg><use href="#ok"/></svg>Funil de oportunidades por cliente e por fábrica</li>
+        </ul>
+      </div>
+      <div class="cena"><svg class="trama" aria-hidden="true"><rect width="100%" height="100%" fill="url(#fios)"/></svg>
+        <div class="folha">
+          <header><b>Quinta-feira</b><span class="chip g">4 compromissos</span></header>
+          <div class="dia"><time>09:00</time><div><b>Visita · Confecções Aurora</b><small>Levar mostruário de verão</small></div></div>
+          <div class="dia"><time>11:30</time><div><b>Retorno · Moda Ponto Firme</b><small>Orçamento enviado há 7 dias</small></div></div>
+          <div class="dia"><time>15:00</time><div><b>Entrega prevista · pedido 1.271</b><small>Avisar o cliente se atrasar</small></div></div>
+          <div class="dia"><time>17:00</time><div><b>Amostra a devolver</b><small>Jacquard · Têxtil Serra Verde</small></div></div>
+        </div>
+      </div>
+    </div>
+    <p style="margin-top:28px;color:var(--muted);font-size:13.5px">Empresas e valores das telas são exemplos ilustrativos.</p>
+  </div>
+</section>
+
+<section class="band" id="beneficios">
+  <div class="w">
+    <span class="k">Benefícios</span>
+    <h2>Tudo o que a sua representação precisa. Nada do que atrapalha.</h2>
+    <p class="sub">Feito para o representante têxtil: simples no celular, completo no computador.</p>
+    <div class="grade g3"><div class="ben rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/></svg></div><h3>Pedidos profissionais</h3><p>Pedido com a tabela da fábrica, PDF com a sua marca e envio automático para fábrica, cliente e você.</p></div><div class="ben rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M7 9v.01M17 15v.01"/></svg></div><h3>Comissões conferidas</h3><p>Regra por representada, previsão de recebimento e alerta de atraso ou pagamento a menor.</p></div><div class="ben rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Agenda e alertas</h3><p>Visitas, retornos, entregas e amostras do dia, com aviso do que está atrasado.</p></div><div class="ben rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 010 7M18 14c2.2.6 3.5 2.6 3.5 6"/></svg></div><h3>Carteira de clientes</h3><p>Cadastro pelo CNPJ, histórico de compras, clientes parados e momento da recompra.</p></div><div class="ben rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></div><h3>Financeiro da representação</h3><p>Contas a pagar e receber, fluxo de caixa de 90 dias e limite de gastos por categoria.</p></div><div class="ben rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 15v3M11 11v7M15 7v11M19 12v6"/></svg></div><h3>Metas e relatórios</h3><p>Vendas × meta, ranking de clientes e fábricas, relatórios em Excel e PDF.</p></div><div class="ben rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3.5"/><path d="M5 21c0-3.9 3.1-7 7-7s7 3.1 7 7"/></svg></div><h3>Equipe e prepostos</h3><p>Acesso tela a tela: cada preposto vê só os clientes dele, e as suas comissões ficam com você.</p></div><div class="ben rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></div><h3>No celular, na visita</h3><p>Funciona no navegador do celular: lance o pedido e consulte a carteira na frente do cliente.</p></div><div class="ben rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Seguro e seu</h3><p>Login com verificação em duas etapas, cópia de segurança diária e exportação completa dos seus dados.</p></div></div>
+  </div>
+</section>
+
+<section class="band escuro" id="ia">
+  <div class="w iag">
+    <div class="rv">
+      <span class="emb">Em desenvolvimento</span>
+      <h2>Fale. A assistente monta o pedido.</h2>
+      <p class="sub">Saiu do cliente? É só contar o que vendeu. A assistente de IA do REP CONTROL TEX monta o pedido completo, pergunta o que estiver faltando e mostra para você confirmar. Confirmou, ela registra e envia para a fábrica, o cliente e você.</p>
+      <div class="ctas"><button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Quero conhecer primeiro</button></div>
+    </div>
+    <div class="chat rv" aria-label="Exemplo de conversa com a assistente" role="img">
+      <div class="msg eu">Estive na Confecções Aurora. Vendi 120 kg de malha PV e 80 kg de moletom, prazo 30/60/90.</div>
+      <div class="msg ia">Pedido montado com a tabela da <b>Malharia Vale Azul</b>: R$ 8.600,00. Falta só uma coisa: qual a cor do moletom?</div>
+      <div class="msg eu">Mescla cinza.</div>
+      <div class="msg ia">Pronto! Confere o pedido nº 1.285? Se estiver ok, eu envio para a <b>fábrica</b>, o <b>cliente</b> e você.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="antes">
+  <div class="w">
+    <span class="k">Antes e depois</span>
+    <h2>A mesma rotina, com a conta fechando no fim do mês.</h2>
+    <div class="comp rv"><div class="row"><div></div><div>Hoje</div><div>Com o REP CONTROL TEX</div></div><div class="row"><div>Pedido</div><div>Digitado no WhatsApp, sem padrão</div><div>Profissional, com tabela da fábrica e cópia para todos</div></div><div class="row"><div>Comissão</div><div>Confia no que a fábrica pagar</div><div>Conferida, com alerta de diferença e atraso</div></div><div class="row"><div>Agenda</div><div>Na memória e no caderno</div><div>Alertas de visita, retorno, entrega e amostra</div></div><div class="row"><div>Clientes</div><div>Espalhados em planilhas</div><div>Carteira única, com quem parou de comprar</div></div><div class="row"><div>Financeiro</div><div>Só descobre no fim do mês</div><div>Fluxo de caixa de 90 dias e gastos sob controle</div></div><div class="row"><div>Equipe</div><div>Planilha compartilhada</div><div>Cada preposto vê só o que você liberar</div></div></div>
+  </div>
+</section>
+
+<section class="band" id="como">
+  <div class="w">
+    <span class="k">Como funciona</span>
+    <h2>Pronto para usar no primeiro dia.</h2>
+    <div class="grade g3">
+      <div class="passo rv"><div class="n">1</div><h3>Cadastre-se</h3><p>Crie sua conta em minutos, sem cartão. São 30 dias grátis para testar tudo do plano Básico.</p></div>
+      <div class="passo rv"><div class="n">2</div><h3>Traga suas planilhas</h3><p>Importe tabelas de preço e clientes por Excel ou CSV. Clientes também entram só pelo CNPJ.</p></div>
+      <div class="passo rv"><div class="n">3</div><h3>Venda e acompanhe</h3><p>Lance pedidos, acompanhe comissões e receba alertas. O app avisa o que precisa da sua atenção.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="quem">
+  <div class="w quem">
+    <div class="rv">
+      <span class="k">Quem faz</span>
+      <h2>Criado por quem conhece o setor têxtil por dentro.</h2>
+      <p class="sub">O REP CONTROL TEX é desenvolvido pela ProfileID, a partir da experiência real em operações industriais têxteis e em processos comerciais. Cada tela nasceu de uma dor do representante: pedido errado, comissão esquecida, cliente que parou de comprar.</p>
+    </div>
+    <div class="sel rv">
+      <div><b>1 lugar</b><span>para pedidos, comissões, agenda e financeiro</span></div>
+      <div><b>30 dias</b><span>de teste grátis, sem cartão de crédito</span></div>
+      <div><b>Sem limite</b><span>de representadas, cada uma com sua regra</span></div>
+      <div><b>Seus dados</b><span>exporte tudo em Excel quando quiser</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="perguntas">
+  <div class="w">
+    <span class="k">Perguntas frequentes</span>
+    <h2>Ficou alguma dúvida?</h2>
+    <div class="faq"><details><summary>Quando o app será lançado?</summary><p>O lançamento está previsto para as próximas semanas. Quem faz o pré-cadastro recebe o aviso primeiro, com acesso antecipado.</p></details><details><summary>Vou precisar cadastrar cartão para testar?</summary><p>Não. Você usa 30 dias com tudo do plano Básico. Só escolhe a forma de pagamento se quiser continuar.</p></details><details><summary>Quanto vai custar?</summary><p>Os planos começam em R$ 97 por mês, com desconto no plano anual. Pague por Pix, boleto ou cartão.</p></details><details><summary>Funciona para mais de uma fábrica?</summary><p>Sim, quantas representadas você tiver, cada uma com a própria regra de comissão, prazo de pagamento e tabela de preço.</p></details><details><summary>Consigo usar no celular?</summary><p>Sim. O app funciona no navegador do celular: você lança o pedido, consulta a carteira e vê a agenda do dia.</p></details><details><summary>Posso trazer minhas planilhas?</summary><p>Sim. Tabelas de preço e clientes entram por planilha Excel ou CSV, e os clientes também pelo CNPJ.</p></details><details><summary>Meus dados ficam seguros?</summary><p>Sim. Seguimos a LGPD, fazemos cópia de segurança diária e você pode baixar ou excluir seus dados quando quiser.</p></details><details><summary>Posso cancelar quando quiser?</summary><p>Sim, pela própria tela e sem multa. Você usa até o fim do período pago.</p></details></div>
+  </div>
+</section>
+
+<section class="band escuro final">
+  <svg class="trama" aria-hidden="true"><rect width="100%" height="100%" fill="url(#fios)"/></svg>
+  <div class="w rv" style="position:relative">
+    <h2>Seja um dos primeiros a usar.</h2>
+    <p class="sub">Faça seu pré-cadastro e receba o aviso de lançamento com acesso antecipado.</p>
+    <div class="ctas"><button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Me avise quando lançar</button></div>
+  </div>
+</section>
+</main>
+
+<footer class="rod">
+  <div class="w">
+    <div>
+      <a class="logo escuro" style="background:none" href="#inicio" aria-label="REP CONTROL TEX"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1740 372" role="img" aria-hidden="true"><g transform="translate(0 6) scale(0.45)"><defs>
+<linearGradient id="rcvb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--rc-r0)"/><stop offset=".33" style="stop-color:var(--rc-r1)"/><stop offset=".55" style="stop-color:var(--rc-r2)"/><stop offset=".8" style="stop-color:var(--rc-r3)"/><stop offset="1" style="stop-color:var(--rc-r2)"/></linearGradient>
+<linearGradient id="rcvl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--rc-r3)"/><stop offset=".45" style="stop-color:var(--rc-r1)"/><stop offset="1" style="stop-color:var(--rc-r2)"/></linearGradient>
+<linearGradient id="rcve" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E5BF5"/><stop offset="1" stop-color="#0A2A8F"/></linearGradient>
+<linearGradient id="rcvd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3FF"/><stop offset=".5" stop-color="#1F6BF0"/><stop offset="1" stop-color="#0B3FC4"/></linearGradient>
+<linearGradient id="rcvf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1450E0"/><stop offset="1" stop-color="#061E66"/></linearGradient>
+</defs>
+<path fill="url(#rcvb)" d="M40 62 Q40 45 57 45 L560 45 C705 45 800 140 800 268 C800 362 755 432 682 478 L858 726 Q862 735 851 735 L692 735 Q684 735 679 728 L392 382 Q386 370 399 370 L518 368 C578 366 614 330 614 284 C614 236 578 201 524 201 L84 201 Q40 201 40 160 Z"/>
+<path fill="url(#rcvl)" opacity=".55" d="M392 382 Q386 370 399 370 L540 368 L682 478 L858 726 Q862 735 851 735 L692 735 Q684 735 679 728 Z"/>
+<path fill="url(#rcve)" d="M44 50 L200 196 L84 201 Q40 201 40 160 L40 58 Z"/>
+<path fill="url(#rcvf)" d="M262 258 L120 410 L120 728 Q120 735 128 735 L634 735 Q645 735 638 726 Z"/>
+<path fill="url(#rcvd)" d="M262 258 L262 600 L634 735 Q645 735 638 726 Z"/>
+<path fill="#0B2E9E" opacity=".55" d="M262 600 L124 733 L634 735 Z"/></g><defs><linearGradient id="rcvrep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F5CFF"/><stop offset="1" stop-color="#0634C8"/></linearGradient>
+<linearGradient id="rcvtx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A66FF"/><stop offset="1" stop-color="#0A2A9C"/></linearGradient>
+<linearGradient id="rcvln" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1F56F0" stop-opacity="0"/><stop offset=".5" stop-color="#1F56F0"/><stop offset="1" stop-color="#1F56F0" stop-opacity="0"/></linearGradient></defs>
+<g fill="url(#rcvrep)"><path transform="translate(376.00 152) scale(0.07380 -0.07651)" d="M80 0H496V466H682L905 0H1338L1065 556C1210 642 1292 785 1292 970C1292 1289 1069 1490 713 1490H80ZM496 788V1152H682C807 1152 886 1079 886 970C886 861 807 788 682 788Z"/><path transform="translate(476.58 152) scale(0.07380 -0.07651)" d="M80 0H1234V352H496V574H1177V914H496V1138H1234V1490H80Z"/><path transform="translate(572.07 152) scale(0.07380 -0.07651)" d="M80 0H496V450H713C1069 450 1292 651 1292 970C1292 1289 1069 1490 713 1490H80ZM496 792V1148H682C807 1148 886 1079 886 970C886 861 807 792 682 792Z"/></g><g fill="var(--rc-tinta)"><path transform="translate(681.00 152) scale(0.07158 -0.07651)" d="M764 -24C1145 -24 1414 208 1456 560H1037C1011 420 915 336 772 336C569 336 460 484 460 744C460 1005 570 1154 772 1154C915 1154 1012 1069 1037 928H1456C1415 1280 1145 1514 764 1514C357 1514 40 1242 40 744C40 250 357 -24 764 -24Z"/><path transform="translate(787.94 152) scale(0.07158 -0.07651)" d="M764 -24C1169 -24 1488 247 1488 744C1488 1242 1169 1514 764 1514C357 1514 40 1242 40 744C40 250 357 -24 764 -24ZM764 336C569 336 460 487 460 744C460 1002 569 1154 764 1154C960 1154 1068 1002 1068 744C1068 487 960 336 764 336Z"/><path transform="translate(897.31 152) scale(0.07158 -0.07651)" d="M80 0H496V544C496 604 496 721 491 855C561 726 627 611 669 544L1008 0H1432V1490H1016V944C1016 873 1017 752 1021 631C963 738 902 849 867 905L504 1490H80Z"/><path transform="translate(1005.54 152) scale(0.07158 -0.07651)" d="M40 1138H464V0H880V1138H1304V1490H40Z"/><path transform="translate(1101.74 152) scale(0.07158 -0.07651)" d="M80 0H496V466H682L905 0H1338L1065 556C1210 642 1292 785 1292 970C1292 1289 1069 1490 713 1490H80ZM496 788V1152H682C807 1152 886 1079 886 970C886 861 807 788 682 788Z"/><path transform="translate(1199.31 152) scale(0.07158 -0.07651)" d="M764 -24C1169 -24 1488 247 1488 744C1488 1242 1169 1514 764 1514C357 1514 40 1242 40 744C40 250 357 -24 764 -24ZM764 336C569 336 460 487 460 744C460 1002 569 1154 764 1154C960 1154 1068 1002 1068 744C1068 487 960 336 764 336Z"/><path transform="translate(1308.68 152) scale(0.07158 -0.07651)" d="M80 0H1138V352H496V1490H80Z"/></g>
+<rect x="1408" y="32" width="318" height="126" rx="22" fill="url(#rcvtx)" transform="skewX(-12) translate(20.2 0)"/>
+<g fill="#FFFFFF"><g transform="translate(1469.9 132.0)"><path transform="translate(0.00 0) scale(0.04966 -0.04966)" d="M141 1138H565L377 0H793L981 1138H1405L1464 1490H200Z"/><path transform="translate(66.80 0) scale(0.04966 -0.04966)" d="M-7 0H1147L1205 352H467L504 574H1185L1241 914H560L597 1138H1335L1393 1490H240Z"/><path transform="translate(130.82 0) scale(0.04966 -0.04966)" d="M-87 0H393L606 256C658 317 706 378 754 439C781 378 809 317 838 256L958 0H1431L1033 773L1620 1490H1150L996 1296C945 1231 895 1165 846 1100C818 1165 791 1231 762 1296L676 1490H220L577 762Z"/></g></g>
+<rect x="368" y="222" width="190" height="4" rx="2" fill="url(#rcvln)"/><rect x="1440" y="222" width="230" height="4" rx="2" fill="url(#rcvln)"/>
+<g fill="var(--rc-tag)"><path transform="translate(590.00 236) scale(0.02776 -0.02013)" d="M793 -20C1161 -20 1425 217 1425 600V779H822V569H1166C1161 355 1018 219 794 219C543 219 371 408 371 745C371 1083 547 1271 788 1271C969 1271 1091 1173 1139 1014H1412C1366 1307 1113 1510 785 1510C395 1510 103 1223 103 743C103 272 382 -20 793 -20Z"/><path transform="translate(644.24 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(690.33 236) scale(0.02776 -0.02013)" d="M673 -23C1029 -23 1237 156 1237 418C1237 678 1020 793 799 846L660 882C539 912 406 962 406 1087C406 1200 508 1283 676 1283C837 1283 945 1209 958 1082H1217C1210 1331 998 1510 680 1510C368 1510 136 1334 136 1071C136 861 283 735 532 671L701 627C862 585 970 536 970 420C970 292 847 205 671 205C503 205 370 281 358 438H95C107 144 326 -23 673 -23Z"/><path transform="translate(738.96 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(788.16 236) scale(0.02776 -0.02013)" d="M50 0H342L464 369H1021L1148 0H1441L909 1490H570ZM535 584 598 774C639 907 684 1074 737 1282C792 1076 839 911 883 774L948 584ZM881 1664C992 1664 1069 1756 1072 1911H923C918 1848 900 1819 859 1819C791 1819 728 1915 608 1915C489 1915 419 1822 415 1670H567C569 1721 589 1761 628 1761C687 1761 762 1664 881 1664Z"/><path transform="translate(841.18 236) scale(0.02776 -0.02013)" d="M788 -20C1178 -20 1471 263 1471 744C1471 1226 1178 1510 788 1510C397 1510 103 1226 103 744C103 264 397 -20 788 -20ZM788 219C544 219 371 405 371 744C371 1085 544 1271 788 1271C1030 1271 1202 1086 1202 744C1202 404 1030 219 788 219Z"/><path transform="translate(922.52 236) scale(0.02776 -0.02013)" d="M417 1490H150V0H417Z"/><path transform="translate(949.92 236) scale(0.02776 -0.02013)" d="M150 0H422V740C422 823 413 980 403 1164C503 970 559 864 637 739L1102 0H1405V1490H1134V708C1134 617 1140 466 1150 322C1085 471 1020 584 967 669L452 1490H150Z"/><path transform="translate(1004.75 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(1053.94 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(1100.02 236) scale(0.02776 -0.02013)" d="M150 0H1075V225H417V1490H150Z"/><path transform="translate(1143.83 236) scale(0.02776 -0.02013)" d="M417 1490H150V0H417Z"/><path transform="translate(1171.23 236) scale(0.02776 -0.02013)" d="M793 -20C1161 -20 1425 217 1425 600V779H822V569H1166C1161 355 1018 219 794 219C543 219 371 408 371 745C371 1083 547 1271 788 1271C969 1271 1091 1173 1139 1014H1412C1366 1307 1113 1510 785 1510C395 1510 103 1223 103 743C103 272 382 -20 793 -20Z"/><path transform="translate(1225.47 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/><path transform="translate(1271.56 236) scale(0.02776 -0.02013)" d="M150 0H422V740C422 823 413 980 403 1164C503 970 559 864 637 739L1102 0H1405V1490H1134V708C1134 617 1140 466 1150 322C1085 471 1020 584 967 669L452 1490H150Z"/><path transform="translate(1326.38 236) scale(0.02776 -0.02013)" d="M83 1265H543V0H810V1265H1269V1490H83Z"/><path transform="translate(1375.58 236) scale(0.02776 -0.02013)" d="M150 0H1122V225H417V641H1066V863H417V1265H1118V1490H150Z"/></g></svg></a>
+      <p style="margin-top:14px;max-width:380px">Gestão inteligente para representantes comerciais do setor têxtil.</p>
+      <p class="feito">Um produto desenvolvido pela <strong>ProfileID</strong>.</p>
+    </div>
+    <div>
+      <h4>Navegue</h4>
+      <ul><li><a href="#beneficios">Benefícios</a></li><li><a href="#como">Como funciona</a></li><li><a href="#ia">Assistente IA</a></li><li><a href="#perguntas">Perguntas</a></li></ul>
+    </div>
+    <div>
+      <h4>Lançamento</h4>
+      <p style="margin-bottom:14px">Deixe seu contato e avisamos você primeiro.</p>
+      <button class="btn cta sm" data-avisar type="button"><svg><use href="#sino"/></svg>Me avise quando lançar</button>
+      <p style="margin-top:14px">Contato: contato@profileid.com.br</p>
+    </div>
+    <div class="base"><span>© <span id="ano">2026</span> ProfileID · CNPJ 70.068.741/0001-90 · Curitiba/PR</span><span>REP CONTROL TEX · Gestão inteligente</span></div>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlg-t">
+  <div class="dlg">
+    <button class="x" type="button" data-fechar aria-label="Fechar">×</button>
+    <div id="passo-form">
+      <h3 id="dlg-t">Me avise quando lançar</h3>
+      <p class="sub">Deixe seus dados e receba o aviso de lançamento com acesso antecipado. Leva 30 segundos.</p>
+      <form id="pre" novalidate>
+        <div class="cp full"><label for="f-nome">Nome <em>*</em></label><input id="f-nome" name="Nome" autocomplete="name" required></div>
+        <div class="cp"><label for="f-tel">WhatsApp <em>*</em></label><input id="f-tel" name="WhatsApp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(41) 99999-0000" required></div>
+        <div class="cp"><label for="f-mail">E-mail <em>*</em></label><input id="f-mail" name="E-mail" type="email" autocomplete="email" placeholder="voce@email.com" required></div>
+        <div class="cp"><label for="f-uf">Estado onde atua <em>*</em></label><select id="f-uf" name="Estado" required><option value="">Selecione</option><option>Vários estados</option><option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option><option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option><option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option><option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option><option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option><option>SE</option><option>TO</option></select></div>
+        <div class="cp"><label for="f-reg">Região ou cidades</label><input id="f-reg" name="Região atendida" placeholder="Ex.: Vale do Itajaí"></div>
+        <div class="cp"><label for="f-seg">Segmento <em>*</em></label><select id="f-seg" name="Segmento" required><option value="">Selecione</option><option>Malharia</option><option>Tecidos planos</option><option>Jeans e denim</option><option>Fios e linhas</option><option>Cama, mesa e banho</option><option>Aviamentos</option><option>Confecção e vestuário</option><option>Estamparia e beneficiamento</option><option>Moda praia e fitness</option><option>Outro</option></select></div>
+        <div class="cp"><label for="f-rep">Quantas representadas?</label><select id="f-rep" name="Representadas"><option value="">Selecione</option><option>1</option><option>2 a 3</option><option>4 a 6</option><option>7 ou mais</option></select></div>
+        <input class="mel" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="ok-lgpd"><input id="f-lgpd" type="checkbox" required> <span>Autorizo a ProfileID a usar estes dados para me avisar sobre o lançamento do REP CONTROL TEX. Posso pedir a exclusão a qualquer momento pelo e-mail contato@profileid.com.br.</span></label>
+        <p class="err" id="erro" role="alert"></p>
+        <button class="btn cta" type="submit" id="enviar"><svg><use href="#sino"/></svg>Quero ser avisado</button>
+      </form>
+    </div>
+    <div id="passo-ok" class="feitoo" hidden>
+      <div class="ck"><svg><use href="#ok"/></svg></div>
+      <h3 style="padding:0">Pré-cadastro feito!</h3>
+      <p class="sub" style="margin:10px auto 22px">Obrigado, <span id="ok-nome"></span>. Você será um dos primeiros a saber quando o REP CONTROL TEX for lançado.</p>
+      <button class="btn cta" type="button" data-fechar style="width:100%">Fechar</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+/* Quando o app for publicado, coloque o endereço aqui: os botões passam a levar para o app. */
+const APP_URL = "";
+const DESTINO = "https://formsubmit.co/ajax/contato@profileid.com.br";
+
+document.getElementById("ano").textContent = new Date().getFullYear();
+
+if (APP_URL) {
+  for (const a of document.querySelectorAll("[data-app]")) { a.href = APP_URL; a.textContent = "Acessar o app"; }
+}
+
+/* revelar ao rolar */
+const io = new IntersectionObserver((es) => {
+  for (const e of es) if (e.isIntersecting) { e.target.classList.add("vis"); io.unobserve(e.target); }
+}, { threshold: .18 });
+for (const el of document.querySelectorAll(".rv")) io.observe(el);
+
+/* contadores e avisos do topo */
+const fmt = (n) => n.toLocaleString("pt-BR");
+const palco = document.querySelector(".palco");
+const ioPalco = new IntersectionObserver((es) => {
+  if (!es[0].isIntersecting) return;
+  ioPalco.disconnect();
+  const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  for (const b of palco.querySelectorAll("[data-conta]")) {
+    const alvo = +b.dataset.conta, pre = b.dataset.pre || "", pos = b.dataset.pos || "";
+    if (reduz) continue;
+    const t0 = performance.now();
+    const passo = (t) => { const p = Math.min(1, (t - t0) / 1400), v = Math.round(alvo * (1 - (1 - p) ** 3)); b.textContent = pre + fmt(v) + pos; if (p < 1) requestAnimationFrame(passo); };
+    requestAnimationFrame(passo);
+  }
+  setTimeout(() => palco.querySelector(".t1").classList.add("on"), 900);
+  setTimeout(() => palco.querySelector(".t2").classList.add("on"), 1700);
+}, { threshold: .3 });
+ioPalco.observe(palco);
+
+/* diálogo */
+const dlg = document.getElementById("dlg");
+const form = document.getElementById("pre");
+const erro = document.getElementById("erro");
+const abrir = () => {
+  document.getElementById("passo-form").hidden = false;
+  document.getElementById("passo-ok").hidden = true;
+  if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
+  setTimeout(() => document.getElementById("f-nome").focus(), 50);
+};
+for (const b of document.querySelectorAll("[data-avisar]")) b.addEventListener("click", abrir);
+for (const b of document.querySelectorAll("[data-fechar]")) b.addEventListener("click", () => dlg.close());
+dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
+
+/* máscara do telefone */
+const tel = document.getElementById("f-tel");
+tel.addEventListener("input", () => {
+  const d = tel.value.replace(/\D/g, "").slice(0, 11);
+  let v = d;
+  if (d.length > 2) v = "(" + d.slice(0, 2) + ") " + d.slice(2);
+  if (d.length > 7) v = "(" + d.slice(0, 2) + ") " + d.slice(2, d.length - 4) + "-" + d.slice(-4);
+  tel.value = v;
+});
+
+/* rascunho do formulário */
+const CH = "rct-pre";
+try { const r = JSON.parse(localStorage.getItem(CH) || "{}"); for (const [k, v] of Object.entries(r)) { const el = form.elements[k]; if (el && typeof v === "string") el.value = v; } } catch (e) {}
+form.addEventListener("input", () => {
+  try { const r = {}; for (const el of form.elements) if (el.name && el.name[0] !== "_") r[el.name] = el.value; localStorage.setItem(CH, JSON.stringify(r)); } catch (e) {}
+});
+
+const valido = () => {
+  let primeiro = null;
+  const marca = (el, ok) => { el.setAttribute("aria-invalid", ok ? "false" : "true"); if (!ok && !primeiro) primeiro = el; };
+  marca(form.elements["Nome"], form.elements["Nome"].value.trim().length >= 2);
+  marca(tel, tel.value.replace(/\D/g, "").length >= 10);
+  marca(form.elements["E-mail"], /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(form.elements["E-mail"].value.trim()));
+  marca(form.elements["Estado"], !!form.elements["Estado"].value);
+  marca(form.elements["Segmento"], !!form.elements["Segmento"].value);
+  const lg = document.getElementById("f-lgpd");
+  if (!primeiro && !lg.checked) { erro.textContent = "Marque a autorização para podermos avisar você."; lg.focus(); return false; }
+  if (primeiro) { erro.textContent = "Confira os campos marcados em vermelho."; primeiro.focus(); return false; }
+  erro.textContent = "";
+  return true;
+};
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  if (!valido()) return;
+  if (form.elements["_honey"].value) return;
+  const btn = document.getElementById("enviar");
+  btn.disabled = true; btn.textContent = "Enviando…";
+  const dados = { _subject: "Pré-cadastro REP CONTROL TEX: " + form.elements["Nome"].value.trim(), _template: "table", _captcha: "false", Origem: "Landing page" };
+  for (const el of form.elements) if (el.name && el.name[0] !== "_") dados[el.name] = el.value.trim();
+  dados["Autorização LGPD"] = "Sim, em " + new Date().toLocaleString("pt-BR");
+  try {
+    const r = await fetch(DESTINO, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(dados) });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    document.getElementById("ok-nome").textContent = dados["Nome"].split(" ")[0];
+    document.getElementById("passo-form").hidden = true;
+    document.getElementById("passo-ok").hidden = false;
+    form.reset();
+    try { localStorage.removeItem(CH); } catch (e2) {}
+  } catch (err) {
+    erro.textContent = "Não conseguimos enviar agora. Tente de novo em instantes ou escreva para contato@profileid.com.br.";
+  } finally {
+    btn.disabled = false; btn.innerHTML = '<svg><use href="#sino"/></svg>Quero ser avisado';
+  }
+});
+}
+</script>
+</body>
+</html>
