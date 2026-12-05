@@ -7,29 +7,7 @@ TAGS_FEST = "#representantecomercial #representantetextil #industriatextil #repc
 
 POSTS = [
 # ───────── FASE 1 · CONTAGEM PARA O LANÇAMENTO ─────────
-dict(id="p01", data="2026-12-07", hora="12:00", fase="Contagem", formato="Post", tema="Comissão conferida (kit 1, pronto)",
-     pronto="post-comissao.jpg", slides=[],
-     legenda=f"""Sua comissão está chegando inteira? 🤔
-
-Fábrica paga a menos, atrasa ou esquece um pedido. No meio de tanta planilha, isso passa batido e o dinheiro fica pelo caminho.
-
-O REP CONTROL TEX confere cada comissão, pedido por pedido, e avisa quando o valor não bate ou quando o prazo vence.
-
-🚀 Lançamento em 18 de dezembro. Pré-cadastro no link da bio.
-
-{TAGS}"""),
-
-dict(id="p02", data="2026-12-09", hora="12:00", fase="Contagem", formato="Reels", tema="Vídeo 'Controle' (kit 1, pronto)",
-     pronto="reels-controle.mp4", slides=[],
-     legenda=f"""Você vende. O app cuida do resto. 🎬
-
-Pedidos, comissões, agenda e carteira de clientes num lugar só, no celular e no computador.
-
-Faltam 9 dias para o lançamento. Garanta seu lugar no pré-cadastro: link na bio.
-
-{TAGS}"""),
-
-dict(id="p03", data="2026-12-11", hora="12:00", fase="Contagem", formato="Carrossel", tema="Como funciona em 3 passos",
+dict(id="p03", data="2026-12-09", hora="12:00", fase="Contagem", formato="Carrossel", tema="Como funciona em 3 passos",
      slides=[
         dict(k="hero", theme="dark", eyebrow="Do pedido à comissão", title="Como o REP CONTROL TEX funciona em [3 passos]", sub="Pronto para usar no primeiro dia. Arraste →", cta="Arraste para ver"),
         dict(k="step", theme="light", num="1", title="Cadastre-se", text="Crie sua conta e cadastre suas representadas, com a comissão, o prazo e as condições de cada fábrica.", tip="Leva poucos minutos."),
@@ -49,7 +27,7 @@ Sem curso, sem complicação: pronto para usar no primeiro dia.
 
 {TAGS}"""),
 
-dict(id="p04", data="2026-12-14", hora="12:00", fase="Contagem", formato="Post", tema="Preço de fundador (500 vagas)",
+dict(id="p04", data="2026-12-11", hora="12:00", fase="Contagem", formato="Post", tema="Preço de fundador (500 vagas)",
      slides=[dict(k="price", theme="light", eyebrow="Preço de fundador", title="Para os [500 primeiros] representantes",
                   old="R$ 99,90", new="R$ 69,90", per="/mês", lines=["Preço travado por 12 meses", "Ou R$ 699 no plano anual", "30 dias grátis, sem cartão", "Pix, boleto ou cartão"],
                   body="Quem faz o pré-cadastro é avisado primeiro quando as vagas abrirem.", cta="Pré-cadastro: link na bio")],

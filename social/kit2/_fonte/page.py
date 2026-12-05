@@ -27,7 +27,8 @@ def month(y, m):
             ds = f"{y}-{m:02d}-{d:02d}"
             p = bydate.get(ds)
             extra = ""
-            if ds == "2026-12-05": extra = '<span class="done">Carrossel publicado</span>'
+            if ds == "2026-12-05": extra = '<span class="done">Carrossel kit 1 publicado</span>'
+            if ds == "2026-12-06": extra = '<span class="done">Reels kit 1 (agendado)</span>'
             if p:
                 cls = FASECOR[p["fase"]]
                 cells += f'<a class="day has {cls}" href="#{p["id"]}"><b>{d}</b><span>{e(p["tema"].split(" (")[0])}</span></a>'
@@ -126,17 +127,17 @@ footer{{padding-block:32px 48px;color:var(--mute);font-size:14px}}
 </style>
 <header class="hero pad"><div class="in">
 <h1>Calendário de conteúdo: dezembro e janeiro</h1>
-<p>REP CONTROL TEX no Instagram e no Facebook, de 7/12 a 29/1: contagem para o lançamento de 18/12, Natal, Ano Novo e um janeiro de funcionalidades. Nada é publicado antes da sua aprovação.</p>
+<p>REP CONTROL TEX no Instagram e no Facebook, de 9/12 a 29/1: contagem para o lançamento de 18/12, Natal, Ano Novo e um janeiro de funcionalidades. Aprovado em 05/12: cada post está agendado para sair sozinho no dia e hora marcados, com aviso no seu celular.</p>
 <div class="nums"><div><b>{len(POSTS)}</b><span>posts</span></div><div><b>{n_new}</b><span>novos, {n_img} artes</span></div><div><b>3x</b><span>por semana (seg, qua, sex)</span></div><div><b>18/12</b><span>lançamento</span></div></div>
 </div></header>
 <main class="pad"><div class="in">
 <section class="cal">{month(2026,12)}{month(2027,1)}</section>
 <div class="legend"><span><i style="background:var(--c1)"></i>Contagem e fim de ano</span><span><i style="background:var(--c2)"></i>Lançamento</span><span><i style="background:var(--c3)"></i>Natal e Ano Novo</span><span><i style="background:var(--c4)"></i>Janeiro: funcionalidades</span></div>
-<div class="notes" style="margin-top:28px"><h2>Para aprovar</h2><ul>
+<div class="notes" style="margin-top:28px"><h2>Como vai ao ar</h2><ul>
 <li>Horário padrão 12h (Brasília). Lançamento às 9h do dia 18, Natal e Ano Novo às 10h, véspera do lançamento às 18h.</li>
 <li>Os posts de 18/12 em diante dizem que o app está no ar: confirme que ele abre nesse dia e que o link da bio leva ao cadastro.</li>
 <li>Nomes de clientes e fábricas e os valores nas telas são ilustrativos, e cada arte avisa isso.</li>
-<li>No Facebook os carrosséis saem como post de várias fotos, na mesma ordem.</li>
+<li>No Facebook os carrosséis saem como post de várias fotos, na mesma ordem.</li>\n<li>As peças do kit 1 já saíram: card de comissão em 27/11, carrossel em 05/12 e Reels na noite de 05/12.</li>
 </ul></div>
 {rows}
 </div></main>
