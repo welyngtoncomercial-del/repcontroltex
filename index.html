@@ -388,6 +388,16 @@ form .btn{grid-column:1/-1;width:100%}
 @media (max-width:900px){.hero .w,.vit,.iag,.quem{grid-template-columns:minmax(0,1fr)}.vit.inv .txt{order:0}.palco{height:auto;min-height:420px;margin-top:8px}.g3{grid-template-columns:minmax(0,1fr)}.rod .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rod .w>div:first-child{grid-column:1/-1}}
 @media (max-width:600px){.logo svg{height:38px}.top .w{height:64px}.top .btn{padding:0 14px;font-size:14px}.g4{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.dk{grid-template-columns:minmax(0,1fr)}.lat{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.desk{right:0}.cel{width:150px;bottom:12px}.t1{left:0;top:2%}.t2{display:none}.comp .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.comp .row>div:first-child{grid-column:1/-1;padding-bottom:4px;border-top:1px solid var(--line)}.comp .row>div:nth-child(2),.comp .row>div:nth-child(3){border-top:0;padding-top:6px}.comp .row:first-child>div:first-child{display:none}.rod .w{grid-template-columns:minmax(0,1fr)}.ctas .btn{width:100%}.sel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 </style>
+<script>
+/* Meta Pixel (anúncios do Instagram/Facebook). Cole o ID do pixel entre as aspas para ativar.
+   Vazio = nada é carregado. Eventos: PageView ao abrir, Lead no pré-cadastro concluído. */
+window.META_PIXEL_ID = "2055338191823293";
+if (window.META_PIXEL_ID) {
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq("init", window.META_PIXEL_ID);
+  fbq("track", "PageView");
+}
+</script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -867,6 +877,7 @@ const PARC = (() => {
 })();
 if (PARC) { const h = document.getElementById("f-parc"); if (h) h.value = PARC; }
 const abrir = () => {
+  try { if (window.fbq) fbq("trackCustom", "AbriuPreCadastro"); } catch (e) {}
   document.getElementById("passo-form").hidden = false;
   document.getElementById("passo-ok").hidden = true;
   if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
@@ -922,6 +933,7 @@ form.addEventListener("submit", async (e) => {
     await fetch(DESTINO, { method: "POST", mode: "no-cors", body: new URLSearchParams(dados), signal: ctl.signal });
     clearTimeout(tm);
     try { window.va("event", { name: "pre-cadastro", segmento: dados["Segmento"] || "", estado: dados["Estado"] || "" }); } catch (e3) {}
+    try { if (window.fbq) fbq("track", "Lead", { content_name: "pre-cadastro", content_category: dados["Segmento"] || "" }, { eventID: "pre-" + Date.now() }); } catch (e4) {}
     document.getElementById("ok-nome").textContent = dados["Nome"].split(" ")[0];
     document.getElementById("passo-form").hidden = true;
     document.getElementById("passo-ok").hidden = false;
