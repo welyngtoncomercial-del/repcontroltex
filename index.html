@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>REP CONTROL TEX</title>
-<meta name="description" content="Gestão completa para representantes comerciais do setor têxtil: pedidos, comissões, agenda, clientes e financeiro num só lugar. Faça seu pré-cadastro e seja avisado no lançamento.">
+<meta name="description" content="Gestão completa para representantes comerciais do setor têxtil: pedidos, comissões, agenda, clientes e financeiro num só lugar. Teste grátis por 30 dias, sem cartão.">
 <meta property="og:title" content="REP CONTROL TEX · Gestão inteligente para representantes têxteis">
-<meta property="og:description" content="Pedidos, comissões, agenda e financeiro num só lugar. Lançamento em dezembro de 2026. Pré-cadastro aberto.">
+<meta property="og:description" content="Pedidos, comissões, agenda e financeiro num só lugar. 30 dias grátis, sem cartão. Preço de fundador para os 500 primeiros.">
 <meta name="theme-color" content="#1F56F0">
 <link rel="canonical" href="https://repcontroltex.com.br/">
 <meta property="og:type" content="website">
@@ -384,6 +384,7 @@ form .btn{grid-column:1/-1;width:100%}
 /* larguras */
 .ct{display:none}
 @media (max-width:600px){.lg{display:none}.ct{display:inline}}
+@media (max-width:440px){.top .btn.lin.sm{display:none}}
 @media (max-width:1020px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{display:none}.top .btn{margin-left:auto}}
 @media (max-width:900px){.hero .w,.vit,.iag,.quem{grid-template-columns:minmax(0,1fr)}.vit.inv .txt{order:0}.palco{height:auto;min-height:420px;margin-top:8px}.g3{grid-template-columns:minmax(0,1fr)}.rod .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rod .w>div:first-child{grid-column:1/-1}}
 @media (max-width:600px){.logo svg{height:38px}.top .w{height:64px}.top .btn{padding:0 14px;font-size:14px}.g4{grid-template-columns:minmax(0,1fr)}form{grid-template-columns:minmax(0,1fr)}.dk{grid-template-columns:minmax(0,1fr)}.lat{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.desk{right:0}.cel{width:150px;bottom:12px}.t1{left:0;top:2%}.t2{display:none}.comp .row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.comp .row>div:first-child{grid-column:1/-1;padding-bottom:4px;border-top:1px solid var(--line)}.comp .row>div:nth-child(2),.comp .row>div:nth-child(3){border-top:0;padding-top:6px}.comp .row:first-child>div:first-child{display:none}.rod .w{grid-template-columns:minmax(0,1fr)}.ctas .btn{width:100%}.sel{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -436,7 +437,8 @@ if (window.META_PIXEL_ID) {
     <nav class="nav" aria-label="Seções">
       <a href="#beneficios">Benefícios</a><a href="#como">Como funciona</a><a href="#apps">Aplicações IA</a><a href="#planos">Planos</a><a href="#perguntas">Perguntas</a>
     </nav>
-    <button class="btn cta sm" data-avisar type="button"><svg><use href="#sino"/></svg><span class="lg">Me avise no lançamento</span><span class="ct">Me avise</span></button>
+    <a class="btn lin sm" data-ir href="https://app.repcontroltex.com.br/entrar">Entrar</a>
+    <a class="btn cta sm" data-ir data-teste href="https://app.repcontroltex.com.br/criar-conta"><span class="lg">Teste grátis por 30 dias</span><span class="ct">Teste grátis</span></a>
   </div>
 </header>
 
@@ -445,13 +447,13 @@ if (window.META_PIXEL_ID) {
   <svg class="trama" aria-hidden="true"><rect width="100%" height="100%" fill="url(#fios)"/></svg>
   <div class="w">
     <div class="rv">
-      <span class="selo"><i></i>Pré-cadastro aberto · lançamento em dezembro de 2026</span>
+      <span class="selo"><i></i>No ar · 30 dias grátis, sem cartão</span>
       <h1>Você vende. <span>O app cuida do resto.</span></h1>
       <p class="lead">Pedidos, comissões, agenda, clientes e financeiro da sua representação têxtil num só lugar — no computador e no celular, na hora da visita.</p>
       <a class="novo" href="#apps"><b>Novo</b>Assistente de Pedidos com IA e RotaSeller<span aria-hidden="true">→</span></a>
       <div class="ctas" style="margin-top:22px">
-        <button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Quero ser avisado no lançamento</button>
-        <a class="btn lin" data-app href="#beneficios">Ver o que o app faz</a>
+        <a class="btn cta" data-ir data-teste href="https://app.repcontroltex.com.br/criar-conta">Começar 30 dias grátis</a>
+        <a class="btn lin" data-ir href="https://app.repcontroltex.com.br/entrar">Já tenho conta · Entrar</a>
       </div>
       <div class="prova">
         <span><svg><use href="#ok"/></svg>30 dias grátis, sem cartão</span>
@@ -708,7 +710,7 @@ if (window.META_PIXEL_ID) {
         <div class="pr">R$ 69,90<small>/mês</small></div>
         <div class="ob">travado por 12 meses · ou R$ 699 no anual (12× de R$ 58,25)</div>
         <ul><li>Representadas e clientes ilimitados</li><li>Comissões previstas e alerta de atraso</li><li>Pedido profissional em PDF</li><li>Importação de planilhas e cliente pelo CNPJ</li><li>Exporte tudo em Excel quando quiser</li></ul>
-        <button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Garantir preço de fundador</button>
+        <a class="btn cta" data-ir data-teste href="https://app.repcontroltex.com.br/criar-conta">Garantir preço de fundador</a>
       </div>
       <div class="pln soon rv"><span class="tg eb">Em breve</span>
         <h3>Pro</h3><div class="ds">Tudo do Essencial + as aplicações com inteligência artificial.</div>
@@ -733,7 +735,7 @@ if (window.META_PIXEL_ID) {
   <div class="w">
     <span class="k">Perguntas frequentes</span>
     <h2>Ficou alguma dúvida?</h2>
-    <div class="faq"><details><summary>Quando o app será lançado?</summary><p>Em dezembro de 2026. Quem faz o pré-cadastro recebe o aviso primeiro, com acesso antecipado.</p></details><details><summary>Vou precisar cadastrar cartão para testar?</summary><p>Não. Você usa 30 dias com tudo do plano Essencial. Só escolhe a forma de pagamento se quiser continuar.</p></details><details><summary>Quanto vai custar?</summary><p>O plano Essencial custa R$ 99,90 por mês. Os 500 primeiros representantes pagam o preço de fundador: R$ 69,90 por mês, travado por 12 meses (ou R$ 699 no plano anual). Pague por Pix, boleto ou cartão.</p></details><details><summary>O que é o preço de fundador?</summary><p>É a condição de lançamento para os 500 primeiros cadastros: R$ 69,90 por mês em vez de R$ 99,90, garantido por 12 meses a partir da primeira mensalidade. Quem faz o pré-cadastro agora é avisado primeiro quando as vagas abrirem.</p></details><details><summary>E as aplicações com IA?</summary><p>O Assistente de Pedidos com IA e o RotaSeller chegam no plano Pro (R$ 149,90 por mês). Fundadores terão condição especial no upgrade.</p></details><details><summary>Funciona para mais de uma fábrica?</summary><p>Sim, quantas representadas você tiver, cada uma com a própria regra de comissão, prazo de pagamento e tabela de preço.</p></details><details><summary>Consigo usar no celular?</summary><p>Sim. O app funciona no navegador do celular: você lança o pedido, consulta a carteira e vê a agenda do dia.</p></details><details><summary>Posso trazer minhas planilhas?</summary><p>Sim. Tabelas de preço e clientes entram por planilha Excel ou CSV, e os clientes também pelo CNPJ.</p></details><details><summary>Meus dados ficam seguros?</summary><p>Sim. Seguimos a LGPD, fazemos cópia de segurança diária e você pode baixar ou excluir seus dados quando quiser.</p></details><details><summary>O que é o RotaSeller?</summary><p>É a aplicação de rotas do REP CONTROL TEX. Você informa a cidade e o bairro; ela mostra no mapa as empresas do seu segmento pelo CNPJ, monta a melhor ordem de visitas e sugere posto, restaurante e hotel mais em conta no caminho.</p></details><details><summary>Como funciona o Assistente de Pedidos?</summary><p>Você conta o que vendeu, por texto ou áudio. A assistente monta o pedido com a tabela da fábrica, pergunta o que faltar e só envia para a fábrica, o cliente e você depois da sua confirmação.</p></details><details><summary>Posso cancelar quando quiser?</summary><p>Sim, pela própria tela e sem multa. Você usa até o fim do período pago.</p></details></div>
+    <div class="faq"><details><summary>Já posso usar?</summary><p>Sim, o app está no ar. Crie sua conta e use 30 dias grátis com tudo do plano Essencial, sem cartão.</p></details><details><summary>Vou precisar cadastrar cartão para testar?</summary><p>Não. Você usa 30 dias com tudo do plano Essencial. Só escolhe a forma de pagamento se quiser continuar.</p></details><details><summary>Quanto vai custar?</summary><p>O plano Essencial custa R$ 99,90 por mês. Os 500 primeiros representantes pagam o preço de fundador: R$ 69,90 por mês, travado por 12 meses (ou R$ 699 no plano anual). Pague por Pix, boleto ou cartão.</p></details><details><summary>O que é o preço de fundador?</summary><p>É a condição de lançamento para os 500 primeiros cadastros: R$ 69,90 por mês em vez de R$ 99,90, garantido por 12 meses a partir da primeira mensalidade. As vagas estão abertas: basta criar a sua conta.</p></details><details><summary>E as aplicações com IA?</summary><p>O Assistente de Pedidos com IA e o RotaSeller chegam no plano Pro (R$ 149,90 por mês). Fundadores terão condição especial no upgrade.</p></details><details><summary>Funciona para mais de uma fábrica?</summary><p>Sim, quantas representadas você tiver, cada uma com a própria regra de comissão, prazo de pagamento e tabela de preço.</p></details><details><summary>Consigo usar no celular?</summary><p>Sim. O app funciona no navegador do celular: você lança o pedido, consulta a carteira e vê a agenda do dia.</p></details><details><summary>Posso trazer minhas planilhas?</summary><p>Sim. Tabelas de preço e clientes entram por planilha Excel ou CSV, e os clientes também pelo CNPJ.</p></details><details><summary>Meus dados ficam seguros?</summary><p>Sim. Seguimos a LGPD, fazemos cópia de segurança diária e você pode baixar ou excluir seus dados quando quiser.</p></details><details><summary>O que é o RotaSeller?</summary><p>É a aplicação de rotas do REP CONTROL TEX. Você informa a cidade e o bairro; ela mostra no mapa as empresas do seu segmento pelo CNPJ, monta a melhor ordem de visitas e sugere posto, restaurante e hotel mais em conta no caminho.</p></details><details><summary>Como funciona o Assistente de Pedidos?</summary><p>Você conta o que vendeu, por texto ou áudio. A assistente monta o pedido com a tabela da fábrica, pergunta o que faltar e só envia para a fábrica, o cliente e você depois da sua confirmação.</p></details><details><summary>Posso cancelar quando quiser?</summary><p>Sim, pela própria tela e sem multa. Você usa até o fim do período pago.</p></details></div>
   </div>
 </section>
 
@@ -741,8 +743,8 @@ if (window.META_PIXEL_ID) {
   <svg class="trama" aria-hidden="true"><rect width="100%" height="100%" fill="url(#fios)"/></svg>
   <div class="w rv" style="position:relative">
     <h2>Seja um dos primeiros a usar.</h2>
-    <p class="sub">O lançamento é em dezembro de 2026. Faça seu pré-cadastro e receba o aviso com acesso antecipado.</p>
-    <div class="ctas"><button class="btn cta" data-avisar type="button"><svg><use href="#sino"/></svg>Me avise quando lançar</button></div>
+    <p class="sub">Crie sua conta em 2 minutos e use 30 dias grátis, sem cartão. Os 500 primeiros garantem o preço de fundador.</p>
+    <div class="ctas"><a class="btn cta" data-ir data-teste href="https://app.repcontroltex.com.br/criar-conta">Começar 30 dias grátis</a></div>
     <p class="sub" style="margin-top:18px">Dúvidas ou pré-reserva: ligue <a href="tel:+554137970017">(41) 3797-0017</a></p>
   </div>
 </section>
@@ -781,7 +783,7 @@ if (window.META_PIXEL_ID) {
     <div>
       <h4>Lançamento</h4>
       <p style="margin-bottom:14px">Deixe seu contato e avisamos você primeiro.</p>
-      <button class="btn cta sm" data-avisar type="button"><svg><use href="#sino"/></svg>Me avise quando lançar</button>
+      <a class="btn cta sm" data-ir data-teste href="https://app.repcontroltex.com.br/criar-conta">Teste grátis por 30 dias</a>
       <p style="margin-top:14px">Telefone e suporte: <a href="tel:+554137970017">(41) 3797-0017</a><br>E-mail: <a href="mailto:contato@profileid.com.br">contato@profileid.com.br</a></p>
       <p style="margin-top:10px">Siga: <a href="https://www.instagram.com/repcontroloficial/" target="_blank" rel="noopener">Instagram</a></p>
     </div>
@@ -793,8 +795,8 @@ if (window.META_PIXEL_ID) {
   <div class="dlg">
     <button class="x" type="button" data-fechar aria-label="Fechar">×</button>
     <div id="passo-form">
-      <h3 id="dlg-t">Me avise quando lançar</h3>
-      <p class="sub">O lançamento é em dezembro de 2026. Deixe seus dados e receba o aviso com acesso antecipado. Leva 30 segundos.</p>
+      <h3 id="dlg-t">Quero ser avisado</h3>
+      <p class="sub">Deixe seus dados e avisamos primeiro quando as aplicações com IA e os planos Pro e Equipe chegarem. Leva 30 segundos.</p>
       <form id="pre" novalidate>
         <div class="cp full"><label for="f-nome">Nome <em>*</em></label><input id="f-nome" name="Nome" autocomplete="name" required></div>
         <div class="cp"><label for="f-tel">WhatsApp <em>*</em></label><input id="f-tel" name="WhatsApp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(41) 99999-0000" required></div>
@@ -805,7 +807,7 @@ if (window.META_PIXEL_ID) {
         <div class="cp"><label for="f-rep">Quantas representadas?</label><select id="f-rep" name="Representadas"><option value="">Selecione</option><option>1</option><option>2 a 3</option><option>4 a 6</option><option>7 ou mais</option></select></div>
         <input class="mel" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="Parceiro" id="f-parc" value="">
-        <label class="ok-lgpd"><input id="f-lgpd" type="checkbox" required> <span>Autorizo a ProfileID a usar estes dados para me avisar sobre o lançamento do REP CONTROL TEX. Posso pedir a exclusão a qualquer momento pelo e-mail contato@profileid.com.br. Veja a <a href="/privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label>
+        <label class="ok-lgpd"><input id="f-lgpd" type="checkbox" required> <span>Autorizo a ProfileID a usar estes dados para me avisar sobre as novidades do REP CONTROL TEX. Posso pedir a exclusão a qualquer momento pelo e-mail contato@profileid.com.br. Veja a <a href="/privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label>
         <p class="err" id="erro" role="alert"></p>
         <button class="btn cta" type="submit" id="enviar"><svg><use href="#sino"/></svg>Quero ser avisado</button>
       </form>
@@ -821,14 +823,18 @@ if (window.META_PIXEL_ID) {
 
 <script>
 {
-/* Quando o app for publicado, coloque o endereço aqui: os botões passam a levar para o app. */
-const APP_URL = "";
 const DESTINO = "https://script.google.com/macros/s/AKfycbw5Lt-rXIuDd6CBDiObC8-Je9j_Ert47s5VvgKuNRh9kOdp0d2nyNVoqnWhOLnhNulU/exec";
 
 document.getElementById("ano").textContent = new Date().getFullYear();
 
-if (APP_URL) {
-  for (const a of document.querySelectorAll("[data-app]")) { a.href = APP_URL; a.textContent = "Acessar o app"; }
+/* leva ?ref= e utm_ do anúncio para o cadastro do app (código de parceiro) */
+if (location.search) {
+  for (const a of document.querySelectorAll("a[data-ir]")) {
+    const u = new URL(a.href); new URLSearchParams(location.search).forEach((v, k) => u.searchParams.set(k, v)); a.href = u.toString();
+  }
+}
+for (const a of document.querySelectorAll("a[data-teste]")) {
+  a.addEventListener("click", () => { try { if (window.fbq) fbq("trackCustom", "ClicouTesteGratis"); } catch (e) {} });
 }
 
 /* revelar ao rolar */
