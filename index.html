@@ -815,7 +815,7 @@ if (window.META_PIXEL_ID) {
     <div id="passo-ok" class="feitoo" hidden>
       <div class="ck"><svg><use href="#ok"/></svg></div>
       <h3 style="padding:0">Pré-cadastro feito!</h3>
-      <p class="sub" style="margin:10px auto 22px">Obrigado, <span id="ok-nome"></span>. Você será um dos primeiros a saber quando o REP CONTROL TEX for lançado. Enviamos uma confirmação para o seu e-mail.</p>
+      <p class="sub" style="margin:10px auto 22px">Obrigado, <span id="ok-nome"></span>. O REP CONTROL TEX já está no ar: <a data-ir href="https://app.repcontroltex.com.br/criar-conta">comece hoje os 30 dias grátis</a>. Enviamos uma confirmação para o seu e-mail.</p>
       <button class="btn cta" type="button" data-fechar style="width:100%">Fechar</button>
     </div>
   </div>
@@ -824,6 +824,7 @@ if (window.META_PIXEL_ID) {
 <script>
 {
 const DESTINO = "https://script.google.com/macros/s/AKfycbw5Lt-rXIuDd6CBDiObC8-Je9j_Ert47s5VvgKuNRh9kOdp0d2nyNVoqnWhOLnhNulU/exec";
+const CRM = "https://app.repcontroltex.com.br/api/pre-cadastro";
 
 document.getElementById("ano").textContent = new Date().getFullYear();
 
@@ -935,6 +936,8 @@ form.addEventListener("submit", async (e) => {
   for (const el of form.elements) if (el.name && el.name[0] !== "_") dados[el.name] = el.value.trim();
   dados["Autorização LGPD"] = "Sim, em " + new Date().toLocaleString("pt-BR");
   try {
+    /* cópia para o CRM: se falhar, o pré-cadastro segue normal pela planilha */
+    fetch(CRM, { method: "POST", mode: "no-cors", keepalive: true, body: new URLSearchParams(dados) }).catch(() => {});
     const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 20000);
     await fetch(DESTINO, { method: "POST", mode: "no-cors", body: new URLSearchParams(dados), signal: ctl.signal });
     clearTimeout(tm);
